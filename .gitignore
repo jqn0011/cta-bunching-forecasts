@@ -1,0 +1,7 @@
+# loose images the scripts may draw at the top of figures/ (slide versions, scratch)
+/figures/*.png
+# large derived data and the logger database
+/data/
+/collect/archive/
+/collect/*.sqlite
+__pycache__/

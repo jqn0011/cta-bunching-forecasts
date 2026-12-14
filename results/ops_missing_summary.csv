@@ -1,0 +1,44 @@
+level,label,cases,share,bus_trips,share_lead5,share_lead10,share_lead20,share_lead40
+group,ambiguous,479,0.0364,88,0.0160,0.0216,0.0312,0.0536
+group,definitional,379,0.0288,108,0.0476,0.0371,0.0276,0.0194
+group,late,121,0.0092,24,0.0080,0.0090,0.0077,0.0108
+group,operations,1973,0.1499,280,0.0916,0.1104,0.1465,0.1895
+group,tracking,10208,0.7757,1389,0.8368,0.8218,0.7870,0.7267
+class,"ambiguous: vanished, or can't tell whether it passed",479,0.0364,88,0.0160,0.0216,0.0312,0.0536
+class,"definitional: arrived, headway invalid",379,0.0288,108,0.0476,0.0371,0.0276,0.0194
+class,late: still short of the stop,121,0.0092,24,0.0080,0.0090,0.0077,0.0108
+class,operations: left service,1242,0.0944,170,0.0466,0.0587,0.0954,0.1253
+class,operations: short-turn,731,0.0555,111,0.0451,0.0517,0.0512,0.0642
+class,"tracking: bus served the stop, outcome lost",8987,0.6829,925,0.7296,0.7129,0.6775,0.6579
+class,tracking: last stop of the pattern not reached by a ping,678,0.0515,386,0.0906,0.0853,0.0693,0.0106
+class,tracking: logger outage,226,0.0172,39,0.0045,0.0070,0.0166,0.0262
+class,"tracking: silent, reappeared past the stop",317,0.0241,75,0.0120,0.0166,0.0235,0.0319
+reason,ambiguous: reappeared elsewhere on route 79,6,0.0005,2,0.0005,0.0000,0.0008,0.0004
+reason,"ambiguous: reappeared going the other way, may have passed the stop first",188,0.0143,27,0.0055,0.0090,0.0079,0.0243
+reason,"ambiguous: vanished mid-route, not seen again within 6 h",285,0.0217,59,0.0100,0.0126,0.0225,0.0289
+reason,"gap: passed the stop unseen, reappeared beyond it going the other way",61,0.0046,13,0.0010,0.0020,0.0069,0.0053
+reason,"gap: reappeared at the far terminal, in time to have served the stop",245,0.0186,57,0.0110,0.0141,0.0159,0.0253
+reason,gap: same trip resumed past the stop after an hour's silence,11,0.0008,5,0.0000,0.0005,0.0008,0.0013
+reason,invalid: across a logger outage or same bus,61,0.0046,26,0.0060,0.0020,0.0028,0.0065
+reason,invalid: headway over 60 min,318,0.0242,85,0.0416,0.0351,0.0248,0.0129
+reason,late: same trip resumed short of the stop after an hour's silence,60,0.0046,9,0.0015,0.0015,0.0054,0.0063
+reason,late: still short of the stop at the expected time + 60 min,61,0.0046,15,0.0065,0.0075,0.0023,0.0046
+reason,"left: out of service, back on route 79 later",17,0.0013,4,0.0000,0.0010,0.0010,0.0021
+reason,left: pulled in at the garage (79th & Wentworth),619,0.0470,85,0.0170,0.0276,0.0519,0.0622
+reason,left: reassigned to route 3,56,0.0043,9,0.0025,0.0015,0.0046,0.0057
+reason,left: reassigned to route 4,13,0.0010,4,0.0000,0.0010,0.0010,0.0013
+reason,left: reassigned to route 53A,31,0.0024,5,0.0005,0.0010,0.0028,0.0032
+reason,left: reassigned to route 8,34,0.0026,10,0.0010,0.0015,0.0033,0.0030
+reason,left: replaced on its block by another bus,472,0.0359,53,0.0255,0.0251,0.0307,0.0477
+reason,outage: the logger had no route-79 data right after the last ping,226,0.0172,39,0.0045,0.0070,0.0166,0.0262
+reason,served: had passed the stop by the issue time,13,0.0010,12,0.0045,0.0015,0.0003,0.0000
+reason,served: moved past the stop while its distance along the pattern froze,119,0.0090,23,0.0050,0.0085,0.0082,0.0114
+reason,served: passed the real stop; the frozen stop position (H12) lies past where it was tracked,50,0.0038,22,0.0060,0.0030,0.0036,0.0034
+reason,served: ping gap over 12 min across the stop,99,0.0075,24,0.0080,0.0080,0.0069,0.0076
+reason,served: ping gap over 20 min split the trip at the stop,270,0.0205,54,0.0085,0.0131,0.0199,0.0283
+reason,served: relabelled (pattern or trip id) before the stop,46,0.0035,13,0.0040,0.0030,0.0038,0.0032
+reason,served: whole trip dropped by the parser (one backward jump > 300 ft),8390,0.6375,786,0.6935,0.6757,0.6348,0.6039
+reason,short-turn: switched to a shorter pattern and ended it before the stop,13,0.0010,5,0.0000,0.0005,0.0005,0.0019
+reason,short-turn: turned back before the stop,672,0.0511,100,0.0411,0.0502,0.0468,0.0584
+reason,short-turn: turned back unseen before the stop,46,0.0035,6,0.0040,0.0010,0.0038,0.0040
+reason,"terminal: ended its trip at the stop (its pattern's last), short of the stop's position",678,0.0515,386,0.0906,0.0853,0.0693,0.0106

@@ -1,0 +1,2 @@
+2026-12-08 16:28 CST  test week (Oct 24-30) scored with the frozen Nov 2 model: 22,091 cases
+2026-12-08 16:40 CST  live period (Nov 3 - Dec 7) scored with the frozen Nov 2 model: 112,861 cases with 30-s truth

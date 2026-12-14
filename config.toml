@@ -1,0 +1,89 @@
+# Project settings in one place. Scripts read this through project_config.py.
+#
+# API keys never go in this file. It only names the environment variables that hold them.
+# Paths are relative to the folder this file is in.
+# Values are the ones used for the ECE 5694 Fall 2026 results; change them to study another
+# route or period. Check the [urls] section first if a download fails: hosts move.
+
+[project]
+route = "79"                       # CTA route studied (79th Street)
+timezone = "America/Chicago"       # CTA's own timestamps (tmstmp, prdtm) are local time here
+service_day_start_hour = 3         # a service day runs 3 am to 3 am local, so late-night trips stay with their day
+# The 10 forecast target stops (stpid). The logger records CTA's predictions at the same stops,
+# so the CTA benchmark covers every target. getpredictions takes at most 10.
+target_stops = ["2762", "17097", "2785", "2794", "17697", "2661", "2670", "2679", "2689", "2698"]
+user_agent = "cta-bunching-forecasts/1.0 (+https://github.com/jqn0011/cta-bunching-forecasts)"
+
+[keys]                             # names of environment variables, not the keys themselves
+cta = "CTA_API_KEY"                # CTA Bus Tracker key (free, from CTA's developer site)
+transitland = "TRANSITLAND_API_KEY"  # Transitland key, only for historical GTFS
+
+[paths]
+data = "data"                      # everything downloaded or derived; not in git
+archive = "collect/archive"        # one gzipped CSV per day of Mansueto positions
+logger_db = "collect/cta_raw.sqlite"
+gtfs_current = "data/gtfs/cta_gtfs_2026-10-26.zip"   # pinned: the timetable stop list comes from this file
+manifest = "data_manifest.csv"
+results = "results"                # scores, tables of numbers, fitted settings (small; in git)
+forecasts = "results/forecasts"               # every test and live forecast (in git)
+figures_paper = "figures/paper"            # the figures the paper uses (in git)
+figures_diagnostics = "figures/diagnostics"  # checks the model scripts draw as they run
+tables = "results/tables"          # LaTeX tables for the paper
+
+[dates]
+# Days of 5-minute archive positions: the recent season, plus the same months in the two years before.
+archive_ranges = [["2026-09-01", "2026-10-30"], ["2025-10-01", "2025-12-15"], ["2024-10-01", "2024-12-15"]]
+# Days that need calendar flags and timetables: the archive plus the live period after it.
+calendar_ranges = [["2024-10-01", "2024-12-15"], ["2025-10-01", "2025-12-15"], ["2026-09-01", "2026-12-31"]]
+
+[logger]
+# getvehicles takes at most 10 routes: route 79 plus the routes that cross it.
+routes = ["79", "9", "49", "8", "3", "4", "52A", "53A", "28", "J14"]
+# Prediction stops default to [project] target_stops.
+interval_s = 30                    # seconds between polls; 2 calls a cycle = 5,760 requests a day
+context_every = 20                 # cycles between detour and alert polls (20 x 30 s = 10 min)
+# Environment variables CTA_ROUTES, CTA_STOPS, CTA_DB, CTA_INTERVAL, CTA_CONTEXT_EVERY override these.
+
+[parser]                           # collect/parse_arrivals.py: bus positions -> stop arrival times
+bin_ft = 100                       # route geometry is rebuilt in 100-ft steps along the pattern
+stop_snap_m = 45                   # a stop must lie within 45 m of the pattern's line
+trip_gap_min = 20                  # a longer silence from a bus starts a new trip
+max_bracket_min = 12               # no arrival time is interpolated across a longer gap between pings
+backslide_ft = 300                 # a trip whose distance jumps back more than this is dropped (most dropped trips turn in the Lakefront loop)
+archive_minute_offset_s = 30       # archive stamps are cut to the minute; read each as its midpoint
+
+[event]                            # what counts as bunched (analysis/data/build_dataset.py)
+bunch_min = 2.0                    # bunched = arriving less than 2 min behind the bus ahead, same stop and direction
+rel_fraction = 0.3333333333333333  # alternative check: under 1/3 of the scheduled headway
+max_headway_min = 60               # longer gaps are service breaks, not headways
+outage_min = 15                    # no route pings this long = an archive or logger outage
+
+[forecast]
+# Lead buckets: name (minutes) -> window of expected travel time to the target stop, in minutes.
+leads = { "5" = [4, 6], "10" = [9, 11], "20" = [18, 22], "40" = [36, 44] }
+# Splits by local calendar date (start inclusive, end exclusive). Training is everything before tune.
+tune = ["2026-10-01", "2026-10-24"]
+test = ["2026-10-24", "2026-10-31"]
+live = ["2026-11-03", "2026-12-07"]          # replayed with the model frozen on Nov 2 (inclusive end)
+freeze_cutoff = "2026-10-31"                 # no training data on or after this date
+
+[scoring]
+seed = 0                           # every bootstrap and random draw starts here
+n_tests = 4                        # four leads compared at once: Bonferroni 98.75% intervals
+p_min = 0.002                      # forecasts are kept inside [p_min, p_max] so ignorance stays finite
+p_max = 0.998
+smoothing_m = 20                   # pseudo-count that shrinks thin climatology cells toward their parent
+
+[calendar]
+# CTA runs its Sunday schedule on these holidays (as observed for the dates above).
+# New Year's Day, Memorial Day and Independence Day are probably on CTA's list too: not checked.
+cta_sunday_service_holidays = ["Labor Day", "Thanksgiving", "Christmas"]   # names as build_calendar.py labels them
+cps_no_school_file = "collect/cps_no_school.csv"   # Chicago Public Schools days without students; add each school year
+
+[urls]
+cta_api = "https://www.ctabustracker.com/bustime/api/v3"
+cta_alerts = "https://www.transitchicago.com/api/1.0/alerts.aspx"
+cta_gtfs = "https://www.transitchicago.com/downloads/sch_data/google_transit.zip"
+mansueto = "https://d2v7z51jmtm0iq.cloudfront.net"   # StopWatch archive (Mansueto Institute)
+transitland_api = "https://transit.land/api/v2/rest"
+transitland_feed = "f-dp3-cta"     # Transitland's ID for CTA's GTFS feed

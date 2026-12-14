@@ -1,0 +1,49 @@
+{
+  "declared_at": "2026-12-09 09:15 CST",
+  "status": "what-if run in the F14 dwell simulator; not a score, changes no forecast",
+  "question": "slide 14: does holding the following bus 1-2 min at its next timing stop, when the 10-min forecast passes a threshold, reduce simulated bunching at the target, and at what cost (delay on the held bus, the gap behind)",
+  "periods": {
+    "live": "results/dwell_forecasts_live.parquet, lead 10 (primary)",
+    "test": "results/dwell_forecasts_test.parquet, lead 10 (replicate)"
+  },
+  "lead": 10,
+  "held_bus": "the case's own bus (the follower)",
+  "triggers": {
+    "analog": "frozen analogs, model of record (primary)",
+    "dwell": "dwell ensemble's own scored forecast (secondary)",
+    "all": "hold every 10-min case, no forecast (reference)"
+  },
+  "thresholds": [0.2, 0.3, 0.4],
+  "headline_threshold": 0.3,
+  "trigger_rule": "hold when p > threshold",
+  "hold_minutes": [1.0, 2.0],
+  "hold_stop": "first timing stop the bus reaches at or after the issue time, per member, if upstream of the target; else no hold in that member",
+  "hold_passage": "the held bus's passage at the hold stop is its departure (arrival + hold)",
+  "one_hold_per_copy": true,
+  "simulator": {
+    "settings": "results/dwell_choice.json (lam 2, sig 0.8, idio, 200 members)",
+    "lam_primary": 2.0,
+    "lam_sensitivity": 0.0,
+    "sig": 0.8,
+    "noise": "idio",
+    "members": 200
+  },
+  "eval_seed": 1,
+  "check_seed": 0,
+  "checks": [
+    "seed 0, no hold: reproduce scored dwell forecasts at lead 10, max abs diff < 1e-6",
+    "hold of 0 min reproduces the no-hold run exactly"
+  ],
+  "bunch_min": 2.0,
+  "dressing_sd_sensitivity": 1.0,
+  "outcomes": [
+    "held bus bunched share at target, with vs without (primary)",
+    "net bunched share summed over all simulated buses at target",
+    "next tracked bus behind that serves the target: headway and bunched share, with vs without; share of holds with none",
+    "delay of held bus at target and at its last simulated timing stop",
+    "held bus headway at the hold stop (no hold) as the stand-in for riders on board",
+    "descriptive: mean wait at target between leader and next bus behind, (h1^2+h2^2)/(2(h1+h2))"
+  ],
+  "bootstrap": {"draws": 1000, "unit": "service day", "level": 0.95, "seed": 0},
+  "baseline_check": "realized bunching rate among flagged cases vs simulated no-hold rate"
+}

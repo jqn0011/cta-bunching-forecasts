@@ -1,0 +1,122 @@
+== Parser drop (tracking): the bus served the stop, its whole trip was discarded
+   case: bus 8147, issued 2026-11-30 17:35 local, pattern 1628 East, target 79th Street & Stony Island (stop 2794), lead 20 min, last known headway 4.2 min
+   classified: served: whole trip dropped by the parser (one backward jump > 300 ft)
+    17:30:06  pid  1628 East pdist    7789  Racine             block 79 -721
+    17:35:31  pid  1628 East pdist   12301  Vincennes          block 79 -721
+    17:39:44  pid  1628 East pdist   15255  Red Line           block 79 -721
+    17:44:57  pid  1628 East pdist   18483  King Dr            block 79 -721
+    17:49:18  pid  1628 East pdist   21142  Cottage Grove      block 79 -721
+    17:54:29  pid  1628 East pdist   25184  Stony Island       block 79 -721
+    17:59:03  pid  1628 East pdist   27109  Stony Island       block 79 -721
+    18:04:08  pid  1628 East pdist   31626  Jeffery            block 79 -721
+    18:08:33  pid  1628 East pdist   35179  Lake Shore Dr      block 79 -721
+    18:13:12  pid  1628 East pdist   37745  Lake Shore Dr      block 79 -721
+    18:16:32  pid  1628 East pdist   38217  Lake Shore Dr      block 79 -721  <- backward jump
+    18:18:32  pid  1628 East pdist   38217  Lake Shore Dr      block 79 -721
+    18:24:05  pid  1628 East pdist   38816  Lake Shore Dr      block 79 -721
+    18:25:24  pid  1598 West pdist     148  Lake Shore Dr      block 79 -721
+    18:28:17  pid  1598 West pdist    2672  Lake Shore Dr      block 79 -721
+    18:33:37  pid  1598 West pdist    6886  Jeffery            block 79 -721
+    18:34:54  pid  1598 West pdist    7777  Jeffery            block 79 -721
+== Short-turn (operations): turned back at the Red Line and joined a westbound trip
+   case: bus 8695, issued 2026-11-03 01:15 local, pattern 1612 East, target 79th Street & Cottage Grove (stop 2785), lead 20 min, last known headway 0.6 min
+   classified: short-turn: turned back before the stop
+    01:10:12  pid  1612 East pdist   13397  Kedzie             block 79 -769
+    01:15:14  pid  1612 East pdist   19553  California         block 79 -769
+    01:20:16  pid  1612 East pdist   25914  Ashland            block 79 -769
+    01:25:17  pid  1612 East pdist   29423  Racine             block 79 -769
+    01:29:16  pid  1612 East pdist   34751  Vincennes          block 79 -769
+    01:31:36  pid  1612 East pdist   37033  Red Line           block 79 -769  <- gap after
+    01:35:27  pid  1598 West pdist   22689  Red Line           block 79 -769  <- gap before
+    01:35:57  pid  1598 West pdist   22217  Red Line           block 79 -769  <- backward jump
+    01:37:09  pid  1598 West pdist   22588  Red Line           block 79 -769
+    01:42:44  pid  1598 West pdist   29405  Racine             block 79 -769
+    01:44:46  pid  1598 West pdist   32096  Ashland            block 79 -769
+== Left service (operations): sat at Pulaski, then ran route 53A
+   case: bus 8697, issued 2026-11-26 18:25 local, pattern 1612 East, target 79th Street & Halsted (stop 2762), lead 20 min, last known headway 5.6 min
+   classified: left: reassigned to route 53A
+    18:10:26  pid  1599 West pdist   59516  Ford City          block 79 -716
+    18:12:48  pid  1599 West pdist   58856  Ford City          block 79 -716  <- backward jump
+    18:13:18  pid  1599 West pdist   58447  Ford City          block 79 -716  <- backward jump
+    18:13:48  pid  1599 West pdist   58546  Ford City          block 79 -716  <- gap after
+    18:20:02  pid  1612 East pdist   10415  Pulaski            block 79 -716  <- gap before
+    18:20:32  pid  1612 East pdist   10415  Pulaski            block 79 -716
+    18:25:32  pid  1612 East pdist   10415  Pulaski            block 79 -716
+    18:30:34  pid  1612 East pdist   10415  Pulaski            block 79 -716
+    18:35:34  pid  1612 East pdist   10415  Pulaski            block 79 -716
+    18:36:04  pid  1612 East pdist   10415  Pulaski            block 79 -716  <- gap after
+== Plain tracking gap: silent from the Red Line, reappeared at Ford City on the same block
+   case: bus 8946, issued 2026-11-14 15:05 local, pattern 1599 West, target 79th Street & Western (stop 2670), lead 20 min, last known headway 4.5 min
+   classified: gap: reappeared at the far terminal, in time to have served the stop
+    15:00:37  pid  1599 West pdist   17047  Cottage Grove      block 79 -715
+    15:03:57  pid  1599 West pdist   21404  Red Line           block 79 -715
+    15:08:19  pid  1599 West pdist   22488  Red Line           block 79 -715  <- gap after
+    16:03:11  pid  1612 East pdist      88  Ford City          block 79 -715  <- gap before
+    16:04:42  pid  1599 West pdist   59410  Ford City          block 79 -715
+    16:04:50  pid  1612 East pdist     300  Ford City          block 79 -715
+    16:07:01  pid  1612 East pdist    2750  Cicero             block 79 -715
+    16:09:56  pid  1612 East pdist    3914  Cicero             block 79 -715
+== Dwell low tail: short-turn: turned back before its terminal, rejoined at Wentworth (garage)
+   case: bus 7959, issued Thu Nov 19 18:40 local, target stop 2689, lead 40 min, pit 0.005, realized headway 3.1 min, ensemble median 22.1 min; realized leader 7963, simulator's leader 1264
+   timeline of bus 7963:
+    18:00:12  pid  1628 East pdist   33200  Jeffery            block 79 -735  <- gap before
+    18:05:16  pid  1628 East pdist   33200  Jeffery            block 79 -735  <- gap after
+    18:07:47  pid  1628 East pdist   33200  Jeffery            block 79 -735  <- gap before
+    18:09:16  pid  1628 East pdist   33200  Jeffery            block 79 -735
+    18:15:47  pid  1628 East pdist   33200  Jeffery            block 79 -735
+    18:16:02  pid  1628 East pdist   33200  Jeffery            block 79 -735  <- gap after
+    18:56:23  pid  1599 West pdist    5024  Wentworth (garage) block 79 -735  <- gap before
+    19:00:08  pid  1599 West pdist   28121  Halsted            block 79 -735
+    19:03:40  pid  1599 West pdist   31599  Racine             block 79 -735
+    19:09:17  pid  1599 West pdist   38123  Western            block 79 -735
+    19:14:16  pid  1599 West pdist   43724  Kedzie             block 79 -735
+    19:19:27  pid  1599 West pdist   48795  Pulaski            block 79 -735
+    19:19:58  pid  1599 West pdist   48795  Pulaski            block 79 -735
+   timeline of the case bus 7959:
+    18:35:14  pid  1599 West pdist   11097  Stony Island       block 79 -724
+    18:39:27  pid  1599 West pdist   14381  Stony Island       block 79 -724
+    18:43:11  pid  1599 West pdist   17435  Cottage Grove      block 79 -724
+    18:47:31  pid  1599 West pdist   20348  King Dr            block 79 -724
+    18:51:49  pid  1599 West pdist   22921  Red Line           block 79 -724
+    18:57:27  pid  1599 West pdist   27404  Halsted            block 79 -724
+    19:01:16  pid  1599 West pdist   30282  Racine             block 79 -724
+    19:06:33  pid  1599 West pdist   35694  Damen              block 79 -724
+    19:11:38  pid  1599 West pdist   40212  California         block 79 -724
+    19:17:00  pid  1599 West pdist   45550  Kedzie             block 79 -724
+    19:21:56  pid  1599 West pdist   48715  Pulaski            block 79 -724
+    19:23:37  pid  1599 West pdist   51315  Ford City          block 79 -724
+== Dwell high tail: left: pulled in at the garage (79th & Wentworth)
+   case: bus 1014, issued Sun Nov 22 09:30 local, target stop 2794, lead 40 min, pit 0.995, realized headway 26.3 min, ensemble median 10.0 min; realized leader 7969, simulator's leader 7911
+   timeline of bus 7911:
+    08:50:30  pid  1599 West pdist   43713  Kedzie             block 79 -711
+    08:54:56  pid  1599 West pdist   49459  Pulaski            block 79 -711
+    08:58:41  pid  1599 West pdist   55780  Cicero             block 79 -711
+    09:03:40  pid  1599 West pdist   59633  Ford City          block 79 -711
+    09:08:38  pid  1599 West pdist   59756  Ford City          block 79 -711
+    09:11:03  pid  1612 East pdist       0  Ford City          block 79 -711
+    09:14:04  pid  1612 East pdist       0  Ford City          block 79 -711
+    09:19:03  pid  1612 East pdist    2843  Cicero             block 79 -711
+    09:24:28  pid  1612 East pdist    7915  Ford City          block 79 -711
+    09:28:59  pid  1612 East pdist   15027  Kedzie             block 79 -711
+    09:33:09  pid  1612 East pdist   18209  California         block 79 -711
+    09:37:32  pid  1612 East pdist   23291  Damen              block 79 -711
+    09:42:18  pid  1612 East pdist   26708  Ashland            block 79 -711
+    09:47:20  pid  1612 East pdist   30069  Racine             block 79 -711
+    09:51:59  pid  1612 East pdist   34116  Vincennes          block 79 -711
+    09:56:45  pid  1612 East pdist   34718  Vincennes          block 79 -711
+    09:59:28  pid  1612 East pdist   35634  Wentworth (garage) block 79 -711  <- gap after
+   timeline of the case bus 1014:
+    09:25:11  pid  1612 East pdist      45  Ford City          block 79 -703
+    09:30:21  pid  1612 East pdist    4721  Cicero             block 79 -703
+    09:34:32  pid  1612 East pdist    9744  Pulaski            block 79 -703
+    09:39:27  pid  1612 East pdist   16166  Kedzie             block 79 -703
+    09:43:31  pid  1612 East pdist   21492  Western            block 79 -703
+    09:49:27  pid  1612 East pdist   26811  Ashland            block 79 -703
+    09:53:44  pid  1612 East pdist   30244  Racine             block 79 -703
+    09:58:21  pid  1612 East pdist   34598  Vincennes          block 79 -703
+    10:03:32  pid  1612 East pdist   37370  Red Line           block 79 -703
+    10:08:24  pid  1612 East pdist   40146  King Dr            block 79 -703
+    10:13:30  pid  1612 East pdist   42631  Cottage Grove      block 79 -703
+    10:18:29  pid  1612 East pdist   46348  Stony Island       block 79 -703  <- gap after
+    10:20:30  pid  1612 East pdist   47528  Stony Island       block 79 -703  <- gap before
+    10:23:31  pid  1612 East pdist   49329  Jeffery            block 79 -703

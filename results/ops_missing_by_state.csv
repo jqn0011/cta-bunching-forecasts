@@ -1,0 +1,11 @@
+cls,cases,last_headway_known,last_headway_under_2min,median_gap_ahead_ft,gap_ahead_under_2000ft
+"ambiguous: vanished, or can't tell whether it passed",479,0.8935,0.0981,5952.8284,0.2348
+"definitional: arrived, headway invalid",379,0.8575,0.0400,13585.7854,0.0933
+kept: has an outcome,112861,0.9567,0.1174,6434.4884,0.1703
+late: still short of the stop,121,0.9421,0.0965,5694.2793,0.2645
+operations: left service,1242,0.8897,0.1032,6409.9879,0.1839
+operations: short-turn,731,0.8714,0.1758,6178.5486,0.2355
+"tracking: bus served the stop, outcome lost",8987,0.8098,0.1048,6274.8308,0.1804
+tracking: last stop of the pattern not reached by a ping,678,0.9602,0.1920,5358.9927,0.2447
+tracking: logger outage,226,0.9735,0.0591,7626.3905,0.1681
+"tracking: silent, reappeared past the stop",317,0.8549,0.1513,4821.2933,0.2110

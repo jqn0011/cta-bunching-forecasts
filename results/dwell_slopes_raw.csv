@@ -1,0 +1,597 @@
+source,direction,seg,tod,n,slope,sample
+logger30,East,0,am peak 6-9,325,0.05574849073729619,logger30 Oct 24 - Dec 8
+logger30,East,0,evening 19-24,503,0.0004590309415225247,logger30 Oct 24 - Dec 8
+logger30,East,0,midday 9-15,934,0.00640124830711931,logger30 Oct 24 - Dec 8
+logger30,East,0,night 0-6,206,-0.02441086133971196,logger30 Oct 24 - Dec 8
+logger30,East,0,pm peak 15-19,467,-0.030460307231483828,logger30 Oct 24 - Dec 8
+logger30,East,1,am peak 6-9,640,0.004209816107964508,logger30 Oct 24 - Dec 8
+logger30,East,1,evening 19-24,1025,0.006628872402458131,logger30 Oct 24 - Dec 8
+logger30,East,1,midday 9-15,1394,0.014618553546456456,logger30 Oct 24 - Dec 8
+logger30,East,1,night 0-6,261,0.0020083239733299915,logger30 Oct 24 - Dec 8
+logger30,East,1,pm peak 15-19,827,0.011034142816343554,logger30 Oct 24 - Dec 8
+logger30,East,2,am peak 6-9,638,-0.002411451679361911,logger30 Oct 24 - Dec 8
+logger30,East,2,evening 19-24,1009,0.002572231388150042,logger30 Oct 24 - Dec 8
+logger30,East,2,midday 9-15,1385,0.012189331236077374,logger30 Oct 24 - Dec 8
+logger30,East,2,night 0-6,276,0.0033523601447809654,logger30 Oct 24 - Dec 8
+logger30,East,2,pm peak 15-19,826,0.0031347679933595523,logger30 Oct 24 - Dec 8
+logger30,East,3,am peak 6-9,633,0.006174197640268271,logger30 Oct 24 - Dec 8
+logger30,East,3,evening 19-24,982,-0.007837338786809174,logger30 Oct 24 - Dec 8
+logger30,East,3,midday 9-15,1361,0.02098745578491093,logger30 Oct 24 - Dec 8
+logger30,East,3,night 0-6,267,0.018627134271084526,logger30 Oct 24 - Dec 8
+logger30,East,3,pm peak 15-19,829,0.005969115214217867,logger30 Oct 24 - Dec 8
+logger30,East,4,am peak 6-9,641,0.02911101141137348,logger30 Oct 24 - Dec 8
+logger30,East,4,evening 19-24,1006,0.01823990048162741,logger30 Oct 24 - Dec 8
+logger30,East,4,midday 9-15,1360,0.026410196285702042,logger30 Oct 24 - Dec 8
+logger30,East,4,night 0-6,263,-0.00252029066967804,logger30 Oct 24 - Dec 8
+logger30,East,4,pm peak 15-19,873,0.024287246197722174,logger30 Oct 24 - Dec 8
+logger30,East,5,am peak 6-9,642,0.007994478665810606,logger30 Oct 24 - Dec 8
+logger30,East,5,evening 19-24,1012,0.001511363232163244,logger30 Oct 24 - Dec 8
+logger30,East,5,midday 9-15,1348,0.006019945240727324,logger30 Oct 24 - Dec 8
+logger30,East,5,night 0-6,263,0.005347261463791699,logger30 Oct 24 - Dec 8
+logger30,East,5,pm peak 15-19,890,0.0026343813668091446,logger30 Oct 24 - Dec 8
+logger30,East,6,am peak 6-9,638,-0.000882902603273517,logger30 Oct 24 - Dec 8
+logger30,East,6,evening 19-24,1012,-0.002738445137983627,logger30 Oct 24 - Dec 8
+logger30,East,6,midday 9-15,1354,-0.0016859172138234213,logger30 Oct 24 - Dec 8
+logger30,East,6,night 0-6,253,-0.0010888508083671908,logger30 Oct 24 - Dec 8
+logger30,East,6,pm peak 15-19,885,-0.029262234102763015,logger30 Oct 24 - Dec 8
+logger30,East,7,am peak 6-9,756,-0.01664226172491969,logger30 Oct 24 - Dec 8
+logger30,East,7,evening 19-24,1019,0.009476322102781666,logger30 Oct 24 - Dec 8
+logger30,East,7,midday 9-15,1379,0.017958083484841764,logger30 Oct 24 - Dec 8
+logger30,East,7,night 0-6,420,-0.006736136293879365,logger30 Oct 24 - Dec 8
+logger30,East,7,pm peak 15-19,1186,0.006770996141032856,logger30 Oct 24 - Dec 8
+logger30,East,8,am peak 6-9,876,0.009480807436702954,logger30 Oct 24 - Dec 8
+logger30,East,8,evening 19-24,1029,0.009999038255166726,logger30 Oct 24 - Dec 8
+logger30,East,8,midday 9-15,1418,0.010557116140328691,logger30 Oct 24 - Dec 8
+logger30,East,8,night 0-6,556,0.003190525255283358,logger30 Oct 24 - Dec 8
+logger30,East,8,pm peak 15-19,1344,0.009683288319424652,logger30 Oct 24 - Dec 8
+logger30,East,9,am peak 6-9,872,0.0035274474402222757,logger30 Oct 24 - Dec 8
+logger30,East,9,evening 19-24,1038,0.022142516829666697,logger30 Oct 24 - Dec 8
+logger30,East,9,midday 9-15,1426,0.03295066253205462,logger30 Oct 24 - Dec 8
+logger30,East,9,night 0-6,542,0.0060627199224615996,logger30 Oct 24 - Dec 8
+logger30,East,9,pm peak 15-19,1344,0.03903356791334678,logger30 Oct 24 - Dec 8
+logger30,East,10,am peak 6-9,875,0.0019416749253219298,logger30 Oct 24 - Dec 8
+logger30,East,10,evening 19-24,1061,0.004416254807149201,logger30 Oct 24 - Dec 8
+logger30,East,10,midday 9-15,1406,0.020959701789023767,logger30 Oct 24 - Dec 8
+logger30,East,10,night 0-6,544,-0.006512438211805701,logger30 Oct 24 - Dec 8
+logger30,East,10,pm peak 15-19,1328,0.01953938036680831,logger30 Oct 24 - Dec 8
+logger30,East,11,am peak 6-9,863,-0.021675688891950425,logger30 Oct 24 - Dec 8
+logger30,East,11,evening 19-24,1064,0.0035252636472136215,logger30 Oct 24 - Dec 8
+logger30,East,11,midday 9-15,1413,-0.003100631628114872,logger30 Oct 24 - Dec 8
+logger30,East,11,night 0-6,540,0.0003942015310295334,logger30 Oct 24 - Dec 8
+logger30,East,11,pm peak 15-19,1323,-0.012483804895883667,logger30 Oct 24 - Dec 8
+logger30,East,12,am peak 6-9,848,-0.07441664314184714,logger30 Oct 24 - Dec 8
+logger30,East,12,evening 19-24,899,0.009615148932447717,logger30 Oct 24 - Dec 8
+logger30,East,12,midday 9-15,1385,-0.028455948663744027,logger30 Oct 24 - Dec 8
+logger30,East,12,night 0-6,503,-0.008570632007866286,logger30 Oct 24 - Dec 8
+logger30,East,12,pm peak 15-19,1150,0.0013069299112186137,logger30 Oct 24 - Dec 8
+logger30,East,13,am peak 6-9,927,-0.040349881685363756,logger30 Oct 24 - Dec 8
+logger30,East,13,evening 19-24,992,0.006393007344497971,logger30 Oct 24 - Dec 8
+logger30,East,13,midday 9-15,1381,0.0010388399159771,logger30 Oct 24 - Dec 8
+logger30,East,13,night 0-6,678,0.011160541316233247,logger30 Oct 24 - Dec 8
+logger30,East,13,pm peak 15-19,1175,0.0025764366396536314,logger30 Oct 24 - Dec 8
+logger30,East,14,am peak 6-9,918,-0.023036267176242575,logger30 Oct 24 - Dec 8
+logger30,East,14,evening 19-24,1002,0.017037995131314876,logger30 Oct 24 - Dec 8
+logger30,East,14,midday 9-15,1380,0.026709870904323637,logger30 Oct 24 - Dec 8
+logger30,East,14,night 0-6,687,0.0003757208626722628,logger30 Oct 24 - Dec 8
+logger30,East,14,pm peak 15-19,1174,0.009712851561467475,logger30 Oct 24 - Dec 8
+logger30,East,15,am peak 6-9,903,-0.009241438812889552,logger30 Oct 24 - Dec 8
+logger30,East,15,evening 19-24,1024,0.01050100656716359,logger30 Oct 24 - Dec 8
+logger30,East,15,midday 9-15,1379,0.018084256189425194,logger30 Oct 24 - Dec 8
+logger30,East,15,night 0-6,684,0.015214209979358033,logger30 Oct 24 - Dec 8
+logger30,East,15,pm peak 15-19,1165,0.015117079839342911,logger30 Oct 24 - Dec 8
+logger30,East,16,am peak 6-9,899,-0.015457428672951532,logger30 Oct 24 - Dec 8
+logger30,East,16,evening 19-24,1027,-0.0022613575601425893,logger30 Oct 24 - Dec 8
+logger30,East,16,midday 9-15,1379,0.0052675661439712225,logger30 Oct 24 - Dec 8
+logger30,East,16,night 0-6,678,0.00750618592622151,logger30 Oct 24 - Dec 8
+logger30,East,16,pm peak 15-19,1154,-0.020423505339701727,logger30 Oct 24 - Dec 8
+logger30,East,17,am peak 6-9,890,-0.017724819506054947,logger30 Oct 24 - Dec 8
+logger30,East,17,evening 19-24,1017,0.019108498505989967,logger30 Oct 24 - Dec 8
+logger30,East,17,midday 9-15,1377,0.03697758417906952,logger30 Oct 24 - Dec 8
+logger30,East,17,night 0-6,678,0.01020717093674808,logger30 Oct 24 - Dec 8
+logger30,East,17,pm peak 15-19,1147,0.0316967041905606,logger30 Oct 24 - Dec 8
+logger30,East,18,am peak 6-9,897,-0.000648195077417596,logger30 Oct 24 - Dec 8
+logger30,East,18,evening 19-24,1010,0.01397511785893238,logger30 Oct 24 - Dec 8
+logger30,East,18,midday 9-15,1363,0.014169916534531984,logger30 Oct 24 - Dec 8
+logger30,East,18,night 0-6,682,0.0008241671139394753,logger30 Oct 24 - Dec 8
+logger30,East,18,pm peak 15-19,1149,0.020870499358674553,logger30 Oct 24 - Dec 8
+logger30,East,19,am peak 6-9,892,-0.0034676183302426175,logger30 Oct 24 - Dec 8
+logger30,East,19,evening 19-24,1010,0.014041173111209485,logger30 Oct 24 - Dec 8
+logger30,East,19,midday 9-15,1364,0.018789295339548526,logger30 Oct 24 - Dec 8
+logger30,East,19,night 0-6,668,0.010865395547417493,logger30 Oct 24 - Dec 8
+logger30,East,19,pm peak 15-19,1160,0.017930924220534723,logger30 Oct 24 - Dec 8
+logger30,West,0,am peak 6-9,129,0.00761750669199394,logger30 Oct 24 - Dec 8
+logger30,West,0,evening 19-24,154,-0.01841655820379881,logger30 Oct 24 - Dec 8
+logger30,West,0,midday 9-15,200,-0.0035993964190059635,logger30 Oct 24 - Dec 8
+logger30,West,0,night 0-6,116,-0.0005302831783767146,logger30 Oct 24 - Dec 8
+logger30,West,0,pm peak 15-19,268,0.009323684210177836,logger30 Oct 24 - Dec 8
+logger30,West,1,am peak 6-9,863,0.05290588181278733,logger30 Oct 24 - Dec 8
+logger30,West,1,evening 19-24,1083,0.05419401155812726,logger30 Oct 24 - Dec 8
+logger30,West,1,midday 9-15,1578,0.09082098839806461,logger30 Oct 24 - Dec 8
+logger30,West,1,night 0-6,812,0.0052196231519948694,logger30 Oct 24 - Dec 8
+logger30,West,1,pm peak 15-19,1269,0.07302035813398847,logger30 Oct 24 - Dec 8
+logger30,West,2,am peak 6-9,855,-0.0014502461986429544,logger30 Oct 24 - Dec 8
+logger30,West,2,evening 19-24,1081,0.021666055604177163,logger30 Oct 24 - Dec 8
+logger30,West,2,midday 9-15,1602,0.03829928156517265,logger30 Oct 24 - Dec 8
+logger30,West,2,night 0-6,788,-0.0001437904391449344,logger30 Oct 24 - Dec 8
+logger30,West,2,pm peak 15-19,1275,0.061961074998060625,logger30 Oct 24 - Dec 8
+logger30,West,3,am peak 6-9,839,-0.016728470417739782,logger30 Oct 24 - Dec 8
+logger30,West,3,evening 19-24,1074,0.035203614673842414,logger30 Oct 24 - Dec 8
+logger30,West,3,midday 9-15,1609,0.0347027338833365,logger30 Oct 24 - Dec 8
+logger30,West,3,night 0-6,803,-0.004258434784929709,logger30 Oct 24 - Dec 8
+logger30,West,3,pm peak 15-19,1287,0.017373744979802524,logger30 Oct 24 - Dec 8
+logger30,West,4,am peak 6-9,834,0.021083564194468815,logger30 Oct 24 - Dec 8
+logger30,West,4,evening 19-24,1101,0.00898048998099546,logger30 Oct 24 - Dec 8
+logger30,West,4,midday 9-15,1600,0.03806483260382104,logger30 Oct 24 - Dec 8
+logger30,West,4,night 0-6,803,0.006579613301775227,logger30 Oct 24 - Dec 8
+logger30,West,4,pm peak 15-19,1277,0.03442139903888871,logger30 Oct 24 - Dec 8
+logger30,West,5,am peak 6-9,811,0.015401085307457842,logger30 Oct 24 - Dec 8
+logger30,West,5,evening 19-24,1116,0.021970285862771586,logger30 Oct 24 - Dec 8
+logger30,West,5,midday 9-15,1627,0.03748080344141356,logger30 Oct 24 - Dec 8
+logger30,West,5,night 0-6,798,0.009273291589723578,logger30 Oct 24 - Dec 8
+logger30,West,5,pm peak 15-19,1273,0.024215387797554475,logger30 Oct 24 - Dec 8
+logger30,West,6,am peak 6-9,803,0.01208709887840158,logger30 Oct 24 - Dec 8
+logger30,West,6,evening 19-24,1114,0.03495970640115681,logger30 Oct 24 - Dec 8
+logger30,West,6,midday 9-15,1629,0.04726870532104431,logger30 Oct 24 - Dec 8
+logger30,West,6,night 0-6,789,0.0049242163148218825,logger30 Oct 24 - Dec 8
+logger30,West,6,pm peak 15-19,1283,0.04337525275300321,logger30 Oct 24 - Dec 8
+logger30,West,7,am peak 6-9,804,-0.01930127974658181,logger30 Oct 24 - Dec 8
+logger30,West,7,evening 19-24,1142,-0.005059406954355464,logger30 Oct 24 - Dec 8
+logger30,West,7,midday 9-15,1619,-0.017263436557289,logger30 Oct 24 - Dec 8
+logger30,West,7,night 0-6,783,-0.012607694845378839,logger30 Oct 24 - Dec 8
+logger30,West,7,pm peak 15-19,1270,-0.020940557330688184,logger30 Oct 24 - Dec 8
+logger30,West,8,am peak 6-9,770,-0.06622584271767201,logger30 Oct 24 - Dec 8
+logger30,West,8,evening 19-24,1036,-0.03986880761771083,logger30 Oct 24 - Dec 8
+logger30,West,8,midday 9-15,1435,-0.03802596115496654,logger30 Oct 24 - Dec 8
+logger30,West,8,night 0-6,751,-0.011381215083886264,logger30 Oct 24 - Dec 8
+logger30,West,8,pm peak 15-19,1205,-0.006653434136365984,logger30 Oct 24 - Dec 8
+logger30,West,9,am peak 6-9,906,-0.008939791545548182,logger30 Oct 24 - Dec 8
+logger30,West,9,evening 19-24,1062,-0.009839579488314949,logger30 Oct 24 - Dec 8
+logger30,West,9,midday 9-15,1609,-0.000590175402163039,logger30 Oct 24 - Dec 8
+logger30,West,9,night 0-6,995,-0.006575867055009751,logger30 Oct 24 - Dec 8
+logger30,West,9,pm peak 15-19,1345,-0.007189160559406831,logger30 Oct 24 - Dec 8
+logger30,West,10,am peak 6-9,928,0.01700584224809693,logger30 Oct 24 - Dec 8
+logger30,West,10,evening 19-24,1059,0.015779792411202462,logger30 Oct 24 - Dec 8
+logger30,West,10,midday 9-15,1624,0.03182026706681496,logger30 Oct 24 - Dec 8
+logger30,West,10,night 0-6,1024,0.011580108526007927,logger30 Oct 24 - Dec 8
+logger30,West,10,pm peak 15-19,1349,0.03568504268462551,logger30 Oct 24 - Dec 8
+logger30,West,11,am peak 6-9,923,0.011934261155717768,logger30 Oct 24 - Dec 8
+logger30,West,11,evening 19-24,1063,0.00233683150180955,logger30 Oct 24 - Dec 8
+logger30,West,11,midday 9-15,1616,0.019959719762940798,logger30 Oct 24 - Dec 8
+logger30,West,11,night 0-6,876,0.007223605223627755,logger30 Oct 24 - Dec 8
+logger30,West,11,pm peak 15-19,1332,0.011984792955705564,logger30 Oct 24 - Dec 8
+logger30,West,12,am peak 6-9,914,0.01820914993076226,logger30 Oct 24 - Dec 8
+logger30,West,12,evening 19-24,1087,-0.00533099729202462,logger30 Oct 24 - Dec 8
+logger30,West,12,midday 9-15,1607,0.009395063882099835,logger30 Oct 24 - Dec 8
+logger30,West,12,night 0-6,848,0.005298392667896261,logger30 Oct 24 - Dec 8
+logger30,West,12,pm peak 15-19,1314,0.02904336784531292,logger30 Oct 24 - Dec 8
+logger30,West,13,am peak 6-9,919,-0.03474240449959583,logger30 Oct 24 - Dec 8
+logger30,West,13,evening 19-24,1096,-0.04177061376458469,logger30 Oct 24 - Dec 8
+logger30,West,13,midday 9-15,1601,-0.05070623702649891,logger30 Oct 24 - Dec 8
+logger30,West,13,night 0-6,794,-0.0008396704752614514,logger30 Oct 24 - Dec 8
+logger30,West,13,pm peak 15-19,1297,-0.032560960236527776,logger30 Oct 24 - Dec 8
+logger30,West,14,am peak 6-9,680,-0.005850254767022337,logger30 Oct 24 - Dec 8
+logger30,West,14,evening 19-24,1047,-0.005743326100212024,logger30 Oct 24 - Dec 8
+logger30,West,14,midday 9-15,1528,-0.0009635431347531845,logger30 Oct 24 - Dec 8
+logger30,West,14,night 0-6,407,0.002532189861705592,logger30 Oct 24 - Dec 8
+logger30,West,14,pm peak 15-19,925,-0.0032239035821458066,logger30 Oct 24 - Dec 8
+logger30,West,15,am peak 6-9,674,-0.004190298505352197,logger30 Oct 24 - Dec 8
+logger30,West,15,evening 19-24,1037,-0.016176725270747264,logger30 Oct 24 - Dec 8
+logger30,West,15,midday 9-15,1524,-0.0174460639714192,logger30 Oct 24 - Dec 8
+logger30,West,15,night 0-6,381,-0.0037060053892455287,logger30 Oct 24 - Dec 8
+logger30,West,15,pm peak 15-19,889,-0.015159345665418227,logger30 Oct 24 - Dec 8
+logger30,West,16,am peak 6-9,664,0.007674157726823482,logger30 Oct 24 - Dec 8
+logger30,West,16,evening 19-24,1010,-0.0018117820803920021,logger30 Oct 24 - Dec 8
+logger30,West,16,midday 9-15,1481,0.0025714133048043834,logger30 Oct 24 - Dec 8
+logger30,West,16,night 0-6,376,0.014914186565176558,logger30 Oct 24 - Dec 8
+logger30,West,16,pm peak 15-19,882,0.003206235538026683,logger30 Oct 24 - Dec 8
+logger30,West,17,am peak 6-9,665,0.010061377395639559,logger30 Oct 24 - Dec 8
+logger30,West,17,evening 19-24,1020,-0.028161697094807762,logger30 Oct 24 - Dec 8
+logger30,West,17,midday 9-15,1523,-0.019740284149439322,logger30 Oct 24 - Dec 8
+logger30,West,17,night 0-6,386,-0.010534722256518397,logger30 Oct 24 - Dec 8
+logger30,West,17,pm peak 15-19,902,-0.05439710652105594,logger30 Oct 24 - Dec 8
+logger30,West,18,am peak 6-9,663,0.0053475120623270814,logger30 Oct 24 - Dec 8
+logger30,West,18,evening 19-24,1028,-0.016488543876972867,logger30 Oct 24 - Dec 8
+logger30,West,18,midday 9-15,1506,0.0019004796035170578,logger30 Oct 24 - Dec 8
+logger30,West,18,night 0-6,383,-0.0056529730144983205,logger30 Oct 24 - Dec 8
+logger30,West,18,pm peak 15-19,919,0.004399354308736752,logger30 Oct 24 - Dec 8
+logger30,West,19,am peak 6-9,675,0.005273943354216867,logger30 Oct 24 - Dec 8
+logger30,West,19,evening 19-24,1011,-0.009050326072536804,logger30 Oct 24 - Dec 8
+logger30,West,19,midday 9-15,1508,-0.009723455699711942,logger30 Oct 24 - Dec 8
+logger30,West,19,night 0-6,363,-0.006779853121419535,logger30 Oct 24 - Dec 8
+logger30,West,19,pm peak 15-19,915,-0.007195104485371293,logger30 Oct 24 - Dec 8
+archive,East,0,am peak 6-9,664,-0.05710363022275451,"archive train (2024, 2025, Sep 2026)"
+archive,East,0,evening 19-24,937,-0.033194052100579415,"archive train (2024, 2025, Sep 2026)"
+archive,East,0,midday 9-15,2664,-0.04020099244465544,"archive train (2024, 2025, Sep 2026)"
+archive,East,0,night 0-6,429,-0.0629901989492468,"archive train (2024, 2025, Sep 2026)"
+archive,East,0,pm peak 15-19,710,-0.03225941285818584,"archive train (2024, 2025, Sep 2026)"
+archive,East,1,am peak 6-9,2600,0.013252498311103937,"archive train (2024, 2025, Sep 2026)"
+archive,East,1,evening 19-24,3161,0.005143614758384289,"archive train (2024, 2025, Sep 2026)"
+archive,East,1,midday 9-15,5173,0.018610914247816898,"archive train (2024, 2025, Sep 2026)"
+archive,East,1,night 0-6,905,0.001746718486686292,"archive train (2024, 2025, Sep 2026)"
+archive,East,1,pm peak 15-19,3158,0.014245660991665741,"archive train (2024, 2025, Sep 2026)"
+archive,East,2,am peak 6-9,2606,0.012377384955105817,"archive train (2024, 2025, Sep 2026)"
+archive,East,2,evening 19-24,3253,0.006923651291811285,"archive train (2024, 2025, Sep 2026)"
+archive,East,2,midday 9-15,5203,0.014217121013076553,"archive train (2024, 2025, Sep 2026)"
+archive,East,2,night 0-6,958,-0.0006038395334268599,"archive train (2024, 2025, Sep 2026)"
+archive,East,2,pm peak 15-19,3199,0.011919539484820711,"archive train (2024, 2025, Sep 2026)"
+archive,East,3,am peak 6-9,2583,0.021067036933601728,"archive train (2024, 2025, Sep 2026)"
+archive,East,3,evening 19-24,3208,0.010130008904921812,"archive train (2024, 2025, Sep 2026)"
+archive,East,3,midday 9-15,5139,0.02318091383450596,"archive train (2024, 2025, Sep 2026)"
+archive,East,3,night 0-6,957,0.010002152270199871,"archive train (2024, 2025, Sep 2026)"
+archive,East,3,pm peak 15-19,3176,0.019778520168745786,"archive train (2024, 2025, Sep 2026)"
+archive,East,4,am peak 6-9,2591,0.020081517205125646,"archive train (2024, 2025, Sep 2026)"
+archive,East,4,evening 19-24,3261,0.01112589250268544,"archive train (2024, 2025, Sep 2026)"
+archive,East,4,midday 9-15,5152,0.01702231959995255,"archive train (2024, 2025, Sep 2026)"
+archive,East,4,night 0-6,1000,0.008117907348519294,"archive train (2024, 2025, Sep 2026)"
+archive,East,4,pm peak 15-19,3340,0.011285792570501819,"archive train (2024, 2025, Sep 2026)"
+archive,East,5,am peak 6-9,2597,0.018741198464724065,"archive train (2024, 2025, Sep 2026)"
+archive,East,5,evening 19-24,3274,0.007820049836692985,"archive train (2024, 2025, Sep 2026)"
+archive,East,5,midday 9-15,5132,0.011347685985542413,"archive train (2024, 2025, Sep 2026)"
+archive,East,5,night 0-6,993,0.0017528443051601287,"archive train (2024, 2025, Sep 2026)"
+archive,East,5,pm peak 15-19,3346,0.009984208480253024,"archive train (2024, 2025, Sep 2026)"
+archive,East,6,am peak 6-9,2592,-0.009018010304006919,"archive train (2024, 2025, Sep 2026)"
+archive,East,6,evening 19-24,3294,-0.004834343830437983,"archive train (2024, 2025, Sep 2026)"
+archive,East,6,midday 9-15,5106,-0.0036502621904738724,"archive train (2024, 2025, Sep 2026)"
+archive,East,6,night 0-6,988,-0.011899596083525137,"archive train (2024, 2025, Sep 2026)"
+archive,East,6,pm peak 15-19,3347,-0.01910688567893863,"archive train (2024, 2025, Sep 2026)"
+archive,East,7,am peak 6-9,3152,-0.017136824974720355,"archive train (2024, 2025, Sep 2026)"
+archive,East,7,evening 19-24,3943,-0.006416240675431017,"archive train (2024, 2025, Sep 2026)"
+archive,East,7,midday 9-15,5757,-0.004829451952068862,"archive train (2024, 2025, Sep 2026)"
+archive,East,7,night 0-6,1572,0.006411697715697957,"archive train (2024, 2025, Sep 2026)"
+archive,East,7,pm peak 15-19,4449,-0.004333576936837312,"archive train (2024, 2025, Sep 2026)"
+archive,East,8,am peak 6-9,3588,0.012883025924621915,"archive train (2024, 2025, Sep 2026)"
+archive,East,8,evening 19-24,4569,0.012300006591596935,"archive train (2024, 2025, Sep 2026)"
+archive,East,8,midday 9-15,6425,0.017683915745955785,"archive train (2024, 2025, Sep 2026)"
+archive,East,8,night 0-6,2381,-0.0036309479392715917,"archive train (2024, 2025, Sep 2026)"
+archive,East,8,pm peak 15-19,5418,0.023001572137445775,"archive train (2024, 2025, Sep 2026)"
+archive,East,9,am peak 6-9,3667,0.007671118192067188,"archive train (2024, 2025, Sep 2026)"
+archive,East,9,evening 19-24,4811,0.018651151930729117,"archive train (2024, 2025, Sep 2026)"
+archive,East,9,midday 9-15,6716,0.027293179804213676,"archive train (2024, 2025, Sep 2026)"
+archive,East,9,night 0-6,2895,-0.0005545993046876767,"archive train (2024, 2025, Sep 2026)"
+archive,East,9,pm peak 15-19,5747,0.025960311856537285,"archive train (2024, 2025, Sep 2026)"
+archive,East,10,am peak 6-9,3625,-0.005252834038757397,"archive train (2024, 2025, Sep 2026)"
+archive,East,10,evening 19-24,4808,0.012143334863129449,"archive train (2024, 2025, Sep 2026)"
+archive,East,10,midday 9-15,6718,0.025075792064681808,"archive train (2024, 2025, Sep 2026)"
+archive,East,10,night 0-6,3044,-0.0048943064277253605,"archive train (2024, 2025, Sep 2026)"
+archive,East,10,pm peak 15-19,5764,0.016391665862676534,"archive train (2024, 2025, Sep 2026)"
+archive,East,11,am peak 6-9,3576,-0.009107608417856315,"archive train (2024, 2025, Sep 2026)"
+archive,East,11,evening 19-24,4647,0.006474204282703993,"archive train (2024, 2025, Sep 2026)"
+archive,East,11,midday 9-15,6458,0.004809130466709343,"archive train (2024, 2025, Sep 2026)"
+archive,East,11,night 0-6,2829,-0.00061426978599743,"archive train (2024, 2025, Sep 2026)"
+archive,East,11,pm peak 15-19,5607,0.008344690405121558,"archive train (2024, 2025, Sep 2026)"
+archive,East,12,am peak 6-9,3419,-0.021348401549342526,"archive train (2024, 2025, Sep 2026)"
+archive,East,12,evening 19-24,4225,-0.006352394522730698,"archive train (2024, 2025, Sep 2026)"
+archive,East,12,midday 9-15,5991,-0.022868881669398957,"archive train (2024, 2025, Sep 2026)"
+archive,East,12,night 0-6,2557,-0.016213213439949397,"archive train (2024, 2025, Sep 2026)"
+archive,East,12,pm peak 15-19,5212,-0.012744498215301079,"archive train (2024, 2025, Sep 2026)"
+archive,East,13,am peak 6-9,3596,-0.017827570160415626,"archive train (2024, 2025, Sep 2026)"
+archive,East,13,evening 19-24,4266,-0.006161607319762293,"archive train (2024, 2025, Sep 2026)"
+archive,East,13,midday 9-15,6032,-0.00213075780767413,"archive train (2024, 2025, Sep 2026)"
+archive,East,13,night 0-6,2911,-0.01137824879035701,"archive train (2024, 2025, Sep 2026)"
+archive,East,13,pm peak 15-19,5284,-0.0030220710630161312,"archive train (2024, 2025, Sep 2026)"
+archive,East,14,am peak 6-9,3745,0.0003045795393214146,"archive train (2024, 2025, Sep 2026)"
+archive,East,14,evening 19-24,4433,0.008281404718154828,"archive train (2024, 2025, Sep 2026)"
+archive,East,14,midday 9-15,6039,0.004874469684356171,"archive train (2024, 2025, Sep 2026)"
+archive,East,14,night 0-6,3262,-0.0032813735644100536,"archive train (2024, 2025, Sep 2026)"
+archive,East,14,pm peak 15-19,5283,0.007631562459717676,"archive train (2024, 2025, Sep 2026)"
+archive,East,15,am peak 6-9,3784,0.0033810245006022145,"archive train (2024, 2025, Sep 2026)"
+archive,East,15,evening 19-24,4485,0.005719786887218287,"archive train (2024, 2025, Sep 2026)"
+archive,East,15,midday 9-15,6079,0.007679098289831854,"archive train (2024, 2025, Sep 2026)"
+archive,East,15,night 0-6,3434,0.001500397965918122,"archive train (2024, 2025, Sep 2026)"
+archive,East,15,pm peak 15-19,5326,0.011308880894347301,"archive train (2024, 2025, Sep 2026)"
+archive,East,16,am peak 6-9,3805,-0.0028346810456286666,"archive train (2024, 2025, Sep 2026)"
+archive,East,16,evening 19-24,4496,-0.0015763959905546441,"archive train (2024, 2025, Sep 2026)"
+archive,East,16,midday 9-15,6095,0.005444574287693092,"archive train (2024, 2025, Sep 2026)"
+archive,East,16,night 0-6,3442,-0.0015913332010371603,"archive train (2024, 2025, Sep 2026)"
+archive,East,16,pm peak 15-19,5342,-0.004620855746792549,"archive train (2024, 2025, Sep 2026)"
+archive,East,17,am peak 6-9,3808,-0.006999250356865265,"archive train (2024, 2025, Sep 2026)"
+archive,East,17,evening 19-24,4510,0.0010180969971443096,"archive train (2024, 2025, Sep 2026)"
+archive,East,17,midday 9-15,6151,0.010431067935776526,"archive train (2024, 2025, Sep 2026)"
+archive,East,17,night 0-6,3435,0.0002346736665951338,"archive train (2024, 2025, Sep 2026)"
+archive,East,17,pm peak 15-19,5336,0.006056005340534526,"archive train (2024, 2025, Sep 2026)"
+archive,East,18,am peak 6-9,3761,0.00682573475915062,"archive train (2024, 2025, Sep 2026)"
+archive,East,18,evening 19-24,4546,0.00843025674978351,"archive train (2024, 2025, Sep 2026)"
+archive,East,18,midday 9-15,6241,0.011196344102338199,"archive train (2024, 2025, Sep 2026)"
+archive,East,18,night 0-6,3439,0.0017277485908745347,"archive train (2024, 2025, Sep 2026)"
+archive,East,18,pm peak 15-19,5371,0.020871252603980532,"archive train (2024, 2025, Sep 2026)"
+archive,East,19,am peak 6-9,3722,0.003744416974606287,"archive train (2024, 2025, Sep 2026)"
+archive,East,19,evening 19-24,4490,0.008485762187146693,"archive train (2024, 2025, Sep 2026)"
+archive,East,19,midday 9-15,6196,0.01129046265975352,"archive train (2024, 2025, Sep 2026)"
+archive,East,19,night 0-6,3338,0.005187473916952248,"archive train (2024, 2025, Sep 2026)"
+archive,East,19,pm peak 15-19,5341,0.016588511962278053,"archive train (2024, 2025, Sep 2026)"
+archive,West,0,am peak 6-9,220,-0.005132410164845051,"archive train (2024, 2025, Sep 2026)"
+archive,West,0,evening 19-24,258,-0.05539010165444515,"archive train (2024, 2025, Sep 2026)"
+archive,West,0,midday 9-15,245,-0.026359186439938894,"archive train (2024, 2025, Sep 2026)"
+archive,West,0,night 0-6,104,-0.02096075810152961,"archive train (2024, 2025, Sep 2026)"
+archive,West,0,pm peak 15-19,349,0.0013135985072597952,"archive train (2024, 2025, Sep 2026)"
+archive,West,1,am peak 6-9,2609,0.01830966765218375,"archive train (2024, 2025, Sep 2026)"
+archive,West,1,evening 19-24,3079,0.011076524381871582,"archive train (2024, 2025, Sep 2026)"
+archive,West,1,midday 9-15,4302,0.025905821838068915,"archive train (2024, 2025, Sep 2026)"
+archive,West,1,night 0-6,1549,0.003140675261292883,"archive train (2024, 2025, Sep 2026)"
+archive,West,1,pm peak 15-19,3312,0.025364262102482733,"archive train (2024, 2025, Sep 2026)"
+archive,West,2,am peak 6-9,3800,0.02496672201779991,"archive train (2024, 2025, Sep 2026)"
+archive,West,2,evening 19-24,4875,0.020092748384989027,"archive train (2024, 2025, Sep 2026)"
+archive,West,2,midday 9-15,6566,0.04176319912987442,"archive train (2024, 2025, Sep 2026)"
+archive,West,2,night 0-6,3283,0.001739540923445775,"archive train (2024, 2025, Sep 2026)"
+archive,West,2,pm peak 15-19,5631,0.04527744112982299,"archive train (2024, 2025, Sep 2026)"
+archive,West,3,am peak 6-9,3769,0.008149674255572479,"archive train (2024, 2025, Sep 2026)"
+archive,West,3,evening 19-24,4998,0.012457974963109703,"archive train (2024, 2025, Sep 2026)"
+archive,West,3,midday 9-15,6622,0.03334838801311086,"archive train (2024, 2025, Sep 2026)"
+archive,West,3,night 0-6,3477,-0.0016284920359923758,"archive train (2024, 2025, Sep 2026)"
+archive,West,3,pm peak 15-19,5596,0.0265214381559904,"archive train (2024, 2025, Sep 2026)"
+archive,West,4,am peak 6-9,3704,0.017589002098974026,"archive train (2024, 2025, Sep 2026)"
+archive,West,4,evening 19-24,5052,0.010124869239512856,"archive train (2024, 2025, Sep 2026)"
+archive,West,4,midday 9-15,6574,0.027549669368797377,"archive train (2024, 2025, Sep 2026)"
+archive,West,4,night 0-6,3451,0.006734409898390814,"archive train (2024, 2025, Sep 2026)"
+archive,West,4,pm peak 15-19,5591,0.02938232932939784,"archive train (2024, 2025, Sep 2026)"
+archive,West,5,am peak 6-9,3637,0.011802937248887379,"archive train (2024, 2025, Sep 2026)"
+archive,West,5,evening 19-24,5093,0.010418913731964236,"archive train (2024, 2025, Sep 2026)"
+archive,West,5,midday 9-15,6591,0.014923941135068187,"archive train (2024, 2025, Sep 2026)"
+archive,West,5,night 0-6,3460,0.0040301851866713055,"archive train (2024, 2025, Sep 2026)"
+archive,West,5,pm peak 15-19,5560,0.02130191486593149,"archive train (2024, 2025, Sep 2026)"
+archive,West,6,am peak 6-9,3633,-0.007054817751499688,"archive train (2024, 2025, Sep 2026)"
+archive,West,6,evening 19-24,5104,0.00765133697925949,"archive train (2024, 2025, Sep 2026)"
+archive,West,6,midday 9-15,6566,0.01595091744824803,"archive train (2024, 2025, Sep 2026)"
+archive,West,6,night 0-6,3415,0.0007679940160737835,"archive train (2024, 2025, Sep 2026)"
+archive,West,6,pm peak 15-19,5539,0.024674318646863605,"archive train (2024, 2025, Sep 2026)"
+archive,West,7,am peak 6-9,3622,-0.040392755025870405,"archive train (2024, 2025, Sep 2026)"
+archive,West,7,evening 19-24,5048,-0.02474050452065522,"archive train (2024, 2025, Sep 2026)"
+archive,West,7,midday 9-15,6473,-0.014296319922404465,"archive train (2024, 2025, Sep 2026)"
+archive,West,7,night 0-6,3258,-0.007971316695987574,"archive train (2024, 2025, Sep 2026)"
+archive,West,7,pm peak 15-19,5382,-0.013263347401631159,"archive train (2024, 2025, Sep 2026)"
+archive,West,8,am peak 6-9,3532,-0.02498169053078572,"archive train (2024, 2025, Sep 2026)"
+archive,West,8,evening 19-24,5009,-0.04757123764211634,"archive train (2024, 2025, Sep 2026)"
+archive,West,8,midday 9-15,6392,-0.03651994707612645,"archive train (2024, 2025, Sep 2026)"
+archive,West,8,night 0-6,3176,-0.01695338706416897,"archive train (2024, 2025, Sep 2026)"
+archive,West,8,pm peak 15-19,5204,-0.02555979483491119,"archive train (2024, 2025, Sep 2026)"
+archive,West,9,am peak 6-9,3667,-0.006376218362334888,"archive train (2024, 2025, Sep 2026)"
+archive,West,9,evening 19-24,5121,-0.0075376216330598385,"archive train (2024, 2025, Sep 2026)"
+archive,West,9,midday 9-15,6591,0.004164340418865613,"archive train (2024, 2025, Sep 2026)"
+archive,West,9,night 0-6,3334,-0.004692101186159741,"archive train (2024, 2025, Sep 2026)"
+archive,West,9,pm peak 15-19,5471,0.010549435642080825,"archive train (2024, 2025, Sep 2026)"
+archive,West,10,am peak 6-9,3906,0.005978964559477066,"archive train (2024, 2025, Sep 2026)"
+archive,West,10,evening 19-24,5033,-0.0033142885296684457,"archive train (2024, 2025, Sep 2026)"
+archive,West,10,midday 9-15,7005,0.021484012973370055,"archive train (2024, 2025, Sep 2026)"
+archive,West,10,night 0-6,3538,-0.0013424310352069015,"archive train (2024, 2025, Sep 2026)"
+archive,West,10,pm peak 15-19,5623,0.02130859064803256,"archive train (2024, 2025, Sep 2026)"
+archive,West,11,am peak 6-9,4101,0.014907076975500824,"archive train (2024, 2025, Sep 2026)"
+archive,West,11,evening 19-24,4862,-5.840457488249438e-05,"archive train (2024, 2025, Sep 2026)"
+archive,West,11,midday 9-15,7069,0.018525298091020867,"archive train (2024, 2025, Sep 2026)"
+archive,West,11,night 0-6,3613,-0.0005144973464881065,"archive train (2024, 2025, Sep 2026)"
+archive,West,11,pm peak 15-19,5430,0.015583120465302283,"archive train (2024, 2025, Sep 2026)"
+archive,West,12,am peak 6-9,3930,0.0074905631733192535,"archive train (2024, 2025, Sep 2026)"
+archive,West,12,evening 19-24,4766,-0.0014645525156752684,"archive train (2024, 2025, Sep 2026)"
+archive,West,12,midday 9-15,6874,0.009561605096278084,"archive train (2024, 2025, Sep 2026)"
+archive,West,12,night 0-6,3224,0.0007290222682270086,"archive train (2024, 2025, Sep 2026)"
+archive,West,12,pm peak 15-19,5216,0.005443253769154608,"archive train (2024, 2025, Sep 2026)"
+archive,West,13,am peak 6-9,3501,-0.017180746298718064,"archive train (2024, 2025, Sep 2026)"
+archive,West,13,evening 19-24,4518,-0.029699761202280475,"archive train (2024, 2025, Sep 2026)"
+archive,West,13,midday 9-15,6472,-0.015314002754092625,"archive train (2024, 2025, Sep 2026)"
+archive,West,13,night 0-6,2546,-0.016283884983925474,"archive train (2024, 2025, Sep 2026)"
+archive,West,13,pm peak 15-19,4689,-0.024961027043963104,"archive train (2024, 2025, Sep 2026)"
+archive,West,14,am peak 6-9,2752,0.0014306451136229985,"archive train (2024, 2025, Sep 2026)"
+archive,West,14,evening 19-24,3385,0.0011451315042051628,"archive train (2024, 2025, Sep 2026)"
+archive,West,14,midday 9-15,5381,0.003936579437214395,"archive train (2024, 2025, Sep 2026)"
+archive,West,14,night 0-6,1283,-0.0032382952235309316,"archive train (2024, 2025, Sep 2026)"
+archive,West,14,pm peak 15-19,3175,0.00011776092908835921,"archive train (2024, 2025, Sep 2026)"
+archive,West,15,am peak 6-9,2774,0.006990397887081603,"archive train (2024, 2025, Sep 2026)"
+archive,West,15,evening 19-24,3314,0.0010496000793474229,"archive train (2024, 2025, Sep 2026)"
+archive,West,15,midday 9-15,5350,0.0014828386917797437,"archive train (2024, 2025, Sep 2026)"
+archive,West,15,night 0-6,1148,0.00022107848200009184,"archive train (2024, 2025, Sep 2026)"
+archive,West,15,pm peak 15-19,3140,-0.000160465537267754,"archive train (2024, 2025, Sep 2026)"
+archive,West,16,am peak 6-9,2765,0.007681458327667613,"archive train (2024, 2025, Sep 2026)"
+archive,West,16,evening 19-24,3293,0.0012658208898523892,"archive train (2024, 2025, Sep 2026)"
+archive,West,16,midday 9-15,5289,0.0013707177524303065,"archive train (2024, 2025, Sep 2026)"
+archive,West,16,night 0-6,1152,0.0014605582738327443,"archive train (2024, 2025, Sep 2026)"
+archive,West,16,pm peak 15-19,3106,-0.004423179110326601,"archive train (2024, 2025, Sep 2026)"
+archive,West,17,am peak 6-9,2727,0.030617586442165175,"archive train (2024, 2025, Sep 2026)"
+archive,West,17,evening 19-24,3196,-0.0002778137785112653,"archive train (2024, 2025, Sep 2026)"
+archive,West,17,midday 9-15,5263,-0.00560737638222922,"archive train (2024, 2025, Sep 2026)"
+archive,West,17,night 0-6,1158,0.0010042225034021994,"archive train (2024, 2025, Sep 2026)"
+archive,West,17,pm peak 15-19,3002,0.010501268323395777,"archive train (2024, 2025, Sep 2026)"
+archive,West,18,am peak 6-9,2786,0.006579861567094724,"archive train (2024, 2025, Sep 2026)"
+archive,West,18,evening 19-24,3229,-0.000487195475746282,"archive train (2024, 2025, Sep 2026)"
+archive,West,18,midday 9-15,5237,0.01458655724092596,"archive train (2024, 2025, Sep 2026)"
+archive,West,18,night 0-6,1080,0.0029500090631765677,"archive train (2024, 2025, Sep 2026)"
+archive,West,18,pm peak 15-19,3154,-0.004229589794311653,"archive train (2024, 2025, Sep 2026)"
+archive,West,19,am peak 6-9,2744,-0.006942431508588379,"archive train (2024, 2025, Sep 2026)"
+archive,West,19,evening 19-24,3192,-0.0025897749971140363,"archive train (2024, 2025, Sep 2026)"
+archive,West,19,midday 9-15,5222,0.0011956514901981488,"archive train (2024, 2025, Sep 2026)"
+archive,West,19,night 0-6,1031,-0.006609852965243445,"archive train (2024, 2025, Sep 2026)"
+archive,West,19,pm peak 15-19,3163,0.0014936232351611155,"archive train (2024, 2025, Sep 2026)"
+archive,East,0,am peak 6-9,130,-0.03936272882182928,archive tune (Oct 1-23 2026)
+archive,East,0,evening 19-24,136,-0.011150757068244905,archive tune (Oct 1-23 2026)
+archive,East,0,midday 9-15,255,-0.022605751840358696,archive tune (Oct 1-23 2026)
+archive,East,0,night 0-6,78,-0.03449353220014368,archive tune (Oct 1-23 2026)
+archive,East,0,pm peak 15-19,163,-0.010023126899408175,archive tune (Oct 1-23 2026)
+archive,East,1,am peak 6-9,345,0.029707010384926603,archive tune (Oct 1-23 2026)
+archive,East,1,evening 19-24,538,0.010606310537023359,archive tune (Oct 1-23 2026)
+archive,East,1,midday 9-15,669,0.006621021364753959,archive tune (Oct 1-23 2026)
+archive,East,1,night 0-6,138,-0.0017357285605243526,archive tune (Oct 1-23 2026)
+archive,East,1,pm peak 15-19,443,0.013028919667437446,archive tune (Oct 1-23 2026)
+archive,East,2,am peak 6-9,352,0.002753168670800132,archive tune (Oct 1-23 2026)
+archive,East,2,evening 19-24,540,0.01597612711806545,archive tune (Oct 1-23 2026)
+archive,East,2,midday 9-15,687,0.0015836368579143258,archive tune (Oct 1-23 2026)
+archive,East,2,night 0-6,136,0.003071540730439021,archive tune (Oct 1-23 2026)
+archive,East,2,pm peak 15-19,444,0.009113083429557719,archive tune (Oct 1-23 2026)
+archive,East,3,am peak 6-9,347,0.037607379296895796,archive tune (Oct 1-23 2026)
+archive,East,3,evening 19-24,521,0.01575351522265531,archive tune (Oct 1-23 2026)
+archive,East,3,midday 9-15,670,0.019766090035751718,archive tune (Oct 1-23 2026)
+archive,East,3,night 0-6,137,0.03107668611590571,archive tune (Oct 1-23 2026)
+archive,East,3,pm peak 15-19,436,0.008153508574452916,archive tune (Oct 1-23 2026)
+archive,East,4,am peak 6-9,349,0.03516744750544903,archive tune (Oct 1-23 2026)
+archive,East,4,evening 19-24,543,0.01235248536411107,archive tune (Oct 1-23 2026)
+archive,East,4,midday 9-15,677,0.023162668323316957,archive tune (Oct 1-23 2026)
+archive,East,4,night 0-6,132,0.02992811581118812,archive tune (Oct 1-23 2026)
+archive,East,4,pm peak 15-19,461,0.0223029462305276,archive tune (Oct 1-23 2026)
+archive,East,5,am peak 6-9,348,0.0259982226005649,archive tune (Oct 1-23 2026)
+archive,East,5,evening 19-24,548,0.002717353755694648,archive tune (Oct 1-23 2026)
+archive,East,5,midday 9-15,677,0.018199083744011343,archive tune (Oct 1-23 2026)
+archive,East,5,night 0-6,130,0.008380404782289321,archive tune (Oct 1-23 2026)
+archive,East,5,pm peak 15-19,465,0.008520665533922256,archive tune (Oct 1-23 2026)
+archive,East,6,am peak 6-9,347,0.00356815894485182,archive tune (Oct 1-23 2026)
+archive,East,6,evening 19-24,552,-0.003681175235157265,archive tune (Oct 1-23 2026)
+archive,East,6,midday 9-15,667,0.026416630127521278,archive tune (Oct 1-23 2026)
+archive,East,6,night 0-6,125,-0.0032260722345672298,archive tune (Oct 1-23 2026)
+archive,East,6,pm peak 15-19,473,-0.026286314009242452,archive tune (Oct 1-23 2026)
+archive,East,7,am peak 6-9,377,-0.002659472532177373,archive tune (Oct 1-23 2026)
+archive,East,7,evening 19-24,551,0.0028969158826676975,archive tune (Oct 1-23 2026)
+archive,East,7,midday 9-15,683,0.009634489983185826,archive tune (Oct 1-23 2026)
+archive,East,7,night 0-6,166,0.016633490916242166,archive tune (Oct 1-23 2026)
+archive,East,7,pm peak 15-19,567,0.009113500102649656,archive tune (Oct 1-23 2026)
+archive,East,8,am peak 6-9,443,0.03019355103503485,archive tune (Oct 1-23 2026)
+archive,East,8,evening 19-24,559,0.020142107603389203,archive tune (Oct 1-23 2026)
+archive,East,8,midday 9-15,690,0.0308323616438771,archive tune (Oct 1-23 2026)
+archive,East,8,night 0-6,213,0.003085944496118101,archive tune (Oct 1-23 2026)
+archive,East,8,pm peak 15-19,661,0.03111171086944565,archive tune (Oct 1-23 2026)
+archive,East,9,am peak 6-9,467,0.025128468885484503,archive tune (Oct 1-23 2026)
+archive,East,9,evening 19-24,576,0.016630319840492954,archive tune (Oct 1-23 2026)
+archive,East,9,midday 9-15,708,0.03150522661194261,archive tune (Oct 1-23 2026)
+archive,East,9,night 0-6,256,-0.003458313291214372,archive tune (Oct 1-23 2026)
+archive,East,9,pm peak 15-19,720,0.02988856176996682,archive tune (Oct 1-23 2026)
+archive,East,10,am peak 6-9,467,0.012890868697968,archive tune (Oct 1-23 2026)
+archive,East,10,evening 19-24,578,-0.0032427550017085573,archive tune (Oct 1-23 2026)
+archive,East,10,midday 9-15,691,0.03654730655966207,archive tune (Oct 1-23 2026)
+archive,East,10,night 0-6,270,-0.0037831835669186755,archive tune (Oct 1-23 2026)
+archive,East,10,pm peak 15-19,713,0.0068363963522650355,archive tune (Oct 1-23 2026)
+archive,East,11,am peak 6-9,466,-0.013193330642894907,archive tune (Oct 1-23 2026)
+archive,East,11,evening 19-24,553,0.007692236585765167,archive tune (Oct 1-23 2026)
+archive,East,11,midday 9-15,679,0.0028517192582170744,archive tune (Oct 1-23 2026)
+archive,East,11,night 0-6,266,0.0007425750978275846,archive tune (Oct 1-23 2026)
+archive,East,11,pm peak 15-19,687,-0.002018199878090605,archive tune (Oct 1-23 2026)
+archive,East,12,am peak 6-9,456,-0.07493565941257697,archive tune (Oct 1-23 2026)
+archive,East,12,evening 19-24,487,-0.003982999290355854,archive tune (Oct 1-23 2026)
+archive,East,12,midday 9-15,669,-0.019605560602891876,archive tune (Oct 1-23 2026)
+archive,East,12,night 0-6,253,-0.0018845893262708535,archive tune (Oct 1-23 2026)
+archive,East,12,pm peak 15-19,608,-0.0382638336456499,archive tune (Oct 1-23 2026)
+archive,East,13,am peak 6-9,475,-0.041008644436588935,archive tune (Oct 1-23 2026)
+archive,East,13,evening 19-24,512,-0.0005646451942289944,archive tune (Oct 1-23 2026)
+archive,East,13,midday 9-15,668,0.021927981519775326,archive tune (Oct 1-23 2026)
+archive,East,13,night 0-6,275,-0.006214060658390535,archive tune (Oct 1-23 2026)
+archive,East,13,pm peak 15-19,618,-0.007131375958602018,archive tune (Oct 1-23 2026)
+archive,East,14,am peak 6-9,490,-0.01720302445604475,archive tune (Oct 1-23 2026)
+archive,East,14,evening 19-24,550,0.019245949982233612,archive tune (Oct 1-23 2026)
+archive,East,14,midday 9-15,669,0.02436875395373806,archive tune (Oct 1-23 2026)
+archive,East,14,night 0-6,322,-0.006501905980417434,archive tune (Oct 1-23 2026)
+archive,East,14,pm peak 15-19,622,0.015924734424833897,archive tune (Oct 1-23 2026)
+archive,East,15,am peak 6-9,478,0.00020425507294725962,archive tune (Oct 1-23 2026)
+archive,East,15,evening 19-24,551,0.011799470217985344,archive tune (Oct 1-23 2026)
+archive,East,15,midday 9-15,672,0.012203908202824503,archive tune (Oct 1-23 2026)
+archive,East,15,night 0-6,345,-0.0013959423844312215,archive tune (Oct 1-23 2026)
+archive,East,15,pm peak 15-19,626,0.014789805237054377,archive tune (Oct 1-23 2026)
+archive,East,16,am peak 6-9,474,-0.0015842384427763253,archive tune (Oct 1-23 2026)
+archive,East,16,evening 19-24,549,-0.00027659826550872804,archive tune (Oct 1-23 2026)
+archive,East,16,midday 9-15,676,0.02919974367968468,archive tune (Oct 1-23 2026)
+archive,East,16,night 0-6,349,0.003924909481041703,archive tune (Oct 1-23 2026)
+archive,East,16,pm peak 15-19,622,0.0049215642040033895,archive tune (Oct 1-23 2026)
+archive,East,17,am peak 6-9,467,-0.023116314639431902,archive tune (Oct 1-23 2026)
+archive,East,17,evening 19-24,550,0.018900403771303354,archive tune (Oct 1-23 2026)
+archive,East,17,midday 9-15,679,0.026011443978380996,archive tune (Oct 1-23 2026)
+archive,East,17,night 0-6,351,0.005380476144907024,archive tune (Oct 1-23 2026)
+archive,East,17,pm peak 15-19,619,0.023477614679685857,archive tune (Oct 1-23 2026)
+archive,East,18,am peak 6-9,464,-0.0025512161426688934,archive tune (Oct 1-23 2026)
+archive,East,18,evening 19-24,543,0.014700629110112723,archive tune (Oct 1-23 2026)
+archive,East,18,midday 9-15,678,0.01229524317626007,archive tune (Oct 1-23 2026)
+archive,East,18,night 0-6,358,-0.003765987072403039,archive tune (Oct 1-23 2026)
+archive,East,18,pm peak 15-19,626,0.021134203133670048,archive tune (Oct 1-23 2026)
+archive,East,19,am peak 6-9,457,0.012847704501267848,archive tune (Oct 1-23 2026)
+archive,East,19,evening 19-24,525,0.010441292073946753,archive tune (Oct 1-23 2026)
+archive,East,19,midday 9-15,660,0.015203490241050655,archive tune (Oct 1-23 2026)
+archive,East,19,night 0-6,351,0.0013912427588694013,archive tune (Oct 1-23 2026)
+archive,East,19,pm peak 15-19,625,0.018430031933409703,archive tune (Oct 1-23 2026)
+archive,West,0,pm peak 15-19,55,-0.040837527108811854,archive tune (Oct 1-23 2026)
+archive,West,1,am peak 6-9,329,0.009902820361181985,archive tune (Oct 1-23 2026)
+archive,West,1,evening 19-24,316,0.005156132754573311,archive tune (Oct 1-23 2026)
+archive,West,1,midday 9-15,433,0.02343566792841826,archive tune (Oct 1-23 2026)
+archive,West,1,night 0-6,207,-0.005386707536054241,archive tune (Oct 1-23 2026)
+archive,West,1,pm peak 15-19,312,0.013908751736023179,archive tune (Oct 1-23 2026)
+archive,West,2,am peak 6-9,441,0.027256038653159714,archive tune (Oct 1-23 2026)
+archive,West,2,evening 19-24,542,0.03255540321450678,archive tune (Oct 1-23 2026)
+archive,West,2,midday 9-15,744,0.03838704760741948,archive tune (Oct 1-23 2026)
+archive,West,2,night 0-6,357,0.005103249914496368,archive tune (Oct 1-23 2026)
+archive,West,2,pm peak 15-19,657,0.06084391106190056,archive tune (Oct 1-23 2026)
+archive,West,3,am peak 6-9,437,0.014221477235782487,archive tune (Oct 1-23 2026)
+archive,West,3,evening 19-24,547,0.040335361188903275,archive tune (Oct 1-23 2026)
+archive,West,3,midday 9-15,745,0.03244534279268603,archive tune (Oct 1-23 2026)
+archive,West,3,night 0-6,364,-0.009499537495416346,archive tune (Oct 1-23 2026)
+archive,West,3,pm peak 15-19,657,0.04059156292288763,archive tune (Oct 1-23 2026)
+archive,West,4,am peak 6-9,434,0.02010090064971924,archive tune (Oct 1-23 2026)
+archive,West,4,evening 19-24,556,0.02795297913181628,archive tune (Oct 1-23 2026)
+archive,West,4,midday 9-15,738,0.033472496957545166,archive tune (Oct 1-23 2026)
+archive,West,4,night 0-6,363,0.0019937599562178613,archive tune (Oct 1-23 2026)
+archive,West,4,pm peak 15-19,652,0.043949133413259706,archive tune (Oct 1-23 2026)
+archive,West,5,am peak 6-9,425,0.02614204513040741,archive tune (Oct 1-23 2026)
+archive,West,5,evening 19-24,562,0.015561830413471903,archive tune (Oct 1-23 2026)
+archive,West,5,midday 9-15,742,0.019762449387656693,archive tune (Oct 1-23 2026)
+archive,West,5,night 0-6,367,0.008944148860860741,archive tune (Oct 1-23 2026)
+archive,West,5,pm peak 15-19,650,0.039457203840387776,archive tune (Oct 1-23 2026)
+archive,West,6,am peak 6-9,417,0.0004997057561448508,archive tune (Oct 1-23 2026)
+archive,West,6,evening 19-24,556,0.01629938476372086,archive tune (Oct 1-23 2026)
+archive,West,6,midday 9-15,735,0.03635618133095359,archive tune (Oct 1-23 2026)
+archive,West,6,night 0-6,356,0.005636835487647546,archive tune (Oct 1-23 2026)
+archive,West,6,pm peak 15-19,650,0.037411427151936544,archive tune (Oct 1-23 2026)
+archive,West,7,am peak 6-9,404,-0.02434780326240274,archive tune (Oct 1-23 2026)
+archive,West,7,evening 19-24,533,0.005395279933252275,archive tune (Oct 1-23 2026)
+archive,West,7,midday 9-15,696,0.004532442595254223,archive tune (Oct 1-23 2026)
+archive,West,7,night 0-6,359,0.0073844547767814815,archive tune (Oct 1-23 2026)
+archive,West,7,pm peak 15-19,632,-0.00014115715119724154,archive tune (Oct 1-23 2026)
+archive,West,8,am peak 6-9,396,-0.03725365046496587,archive tune (Oct 1-23 2026)
+archive,West,8,evening 19-24,514,-0.012869248949861684,archive tune (Oct 1-23 2026)
+archive,West,8,midday 9-15,656,-0.010793153562933344,archive tune (Oct 1-23 2026)
+archive,West,8,night 0-6,354,-0.013017825763240324,archive tune (Oct 1-23 2026)
+archive,West,8,pm peak 15-19,620,-0.03145966227820733,archive tune (Oct 1-23 2026)
+archive,West,9,am peak 6-9,417,-0.01722198825446299,archive tune (Oct 1-23 2026)
+archive,West,9,evening 19-24,526,-0.0035217872377928047,archive tune (Oct 1-23 2026)
+archive,West,9,midday 9-15,687,0.00991841877900282,archive tune (Oct 1-23 2026)
+archive,West,9,night 0-6,378,-0.004647200421457429,archive tune (Oct 1-23 2026)
+archive,West,9,pm peak 15-19,637,0.004248439996092348,archive tune (Oct 1-23 2026)
+archive,West,10,am peak 6-9,462,0.006856971177045957,archive tune (Oct 1-23 2026)
+archive,West,10,evening 19-24,535,0.00042272044339263854,archive tune (Oct 1-23 2026)
+archive,West,10,midday 9-15,736,0.032454535932028676,archive tune (Oct 1-23 2026)
+archive,West,10,night 0-6,414,0.0009035680405516522,archive tune (Oct 1-23 2026)
+archive,West,10,pm peak 15-19,677,0.018495347534936427,archive tune (Oct 1-23 2026)
+archive,West,11,am peak 6-9,473,0.0245899986534816,archive tune (Oct 1-23 2026)
+archive,West,11,evening 19-24,549,0.00981209273635472,archive tune (Oct 1-23 2026)
+archive,West,11,midday 9-15,757,0.01828064585425508,archive tune (Oct 1-23 2026)
+archive,West,11,night 0-6,408,0.006774087038519437,archive tune (Oct 1-23 2026)
+archive,West,11,pm peak 15-19,672,0.02228722608847984,archive tune (Oct 1-23 2026)
+archive,West,12,am peak 6-9,455,0.012750403110895005,archive tune (Oct 1-23 2026)
+archive,West,12,evening 19-24,558,0.0013716772332900424,archive tune (Oct 1-23 2026)
+archive,West,12,midday 9-15,750,0.022268746452624662,archive tune (Oct 1-23 2026)
+archive,West,12,night 0-6,383,0.008386275860077636,archive tune (Oct 1-23 2026)
+archive,West,12,pm peak 15-19,640,0.01494665570826379,archive tune (Oct 1-23 2026)
+archive,West,13,am peak 6-9,414,0.003930267428433737,archive tune (Oct 1-23 2026)
+archive,West,13,evening 19-24,554,-0.037530895031189976,archive tune (Oct 1-23 2026)
+archive,West,13,midday 9-15,744,-0.01471845985862458,archive tune (Oct 1-23 2026)
+archive,West,13,night 0-6,308,0.0052522445206865526,archive tune (Oct 1-23 2026)
+archive,West,13,pm peak 15-19,566,-0.009749019933039596,archive tune (Oct 1-23 2026)
+archive,West,14,am peak 6-9,353,2.5103170100608603e-05,archive tune (Oct 1-23 2026)
+archive,West,14,evening 19-24,531,-0.009939191498422371,archive tune (Oct 1-23 2026)
+archive,West,14,midday 9-15,726,-0.004404527048076793,archive tune (Oct 1-23 2026)
+archive,West,14,night 0-6,192,0.0002525059866026663,archive tune (Oct 1-23 2026)
+archive,West,14,pm peak 15-19,459,-0.007929892054208257,archive tune (Oct 1-23 2026)
+archive,West,15,am peak 6-9,351,-0.0014716742338939486,archive tune (Oct 1-23 2026)
+archive,West,15,evening 19-24,528,-0.00999208227598737,archive tune (Oct 1-23 2026)
+archive,West,15,midday 9-15,723,-0.007813865273274795,archive tune (Oct 1-23 2026)
+archive,West,15,night 0-6,189,0.007870833161444187,archive tune (Oct 1-23 2026)
+archive,West,15,pm peak 15-19,442,-0.002688170399702128,archive tune (Oct 1-23 2026)
+archive,West,16,am peak 6-9,346,0.00527293789897341,archive tune (Oct 1-23 2026)
+archive,West,16,evening 19-24,513,-0.002124202437043773,archive tune (Oct 1-23 2026)
+archive,West,16,midday 9-15,706,0.0003381077159789531,archive tune (Oct 1-23 2026)
+archive,West,16,night 0-6,195,-0.0032911438280361577,archive tune (Oct 1-23 2026)
+archive,West,16,pm peak 15-19,433,0.002744507817801809,archive tune (Oct 1-23 2026)
+archive,West,17,am peak 6-9,337,0.03563729950433355,archive tune (Oct 1-23 2026)
+archive,West,17,evening 19-24,512,-0.021678742789014775,archive tune (Oct 1-23 2026)
+archive,West,17,midday 9-15,717,-0.0066309379526618955,archive tune (Oct 1-23 2026)
+archive,West,17,night 0-6,199,0.0006818832294639405,archive tune (Oct 1-23 2026)
+archive,West,17,pm peak 15-19,430,0.002691344731520969,archive tune (Oct 1-23 2026)
+archive,West,18,am peak 6-9,342,-0.003268670396579001,archive tune (Oct 1-23 2026)
+archive,West,18,evening 19-24,505,-0.00935897836169608,archive tune (Oct 1-23 2026)
+archive,West,18,midday 9-15,705,-0.0010207857348374044,archive tune (Oct 1-23 2026)
+archive,West,18,night 0-6,193,-0.006805016955247297,archive tune (Oct 1-23 2026)
+archive,West,18,pm peak 15-19,445,-0.0026356232553684657,archive tune (Oct 1-23 2026)
+archive,West,19,am peak 6-9,341,-0.0034060925186696106,archive tune (Oct 1-23 2026)
+archive,West,19,evening 19-24,493,7.923861863397584e-05,archive tune (Oct 1-23 2026)
+archive,West,19,midday 9-15,700,-0.008632627129453271,archive tune (Oct 1-23 2026)
+archive,West,19,night 0-6,177,0.010988129263640956,archive tune (Oct 1-23 2026)
+archive,West,19,pm peak 15-19,445,-0.002711566103525332,archive tune (Oct 1-23 2026)

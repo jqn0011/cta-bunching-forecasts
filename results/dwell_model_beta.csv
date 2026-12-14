@@ -1,0 +1,41 @@
+direction,seg,beta,name
+West,0,-0.03495000106427843,Lake Shore Dr -> Exchange
+West,1,0.02656410916786174,Exchange -> Yates
+West,2,0.03588568181025769,Yates -> Jeffery
+West,3,0.026049849324011637,Jeffery -> Stony Island
+West,4,0.025552829644031144,Stony Island -> Greenwood
+West,5,0.01671435293259532,Greenwood -> Cottage Grove
+West,6,0.017723425404000633,Cottage Grove -> King Dr
+West,7,-0.01680585647682027,King Dr -> Red Line
+West,8,-0.035460040347812034,Red Line -> Vincennes
+West,9,0.005117390900790454,Vincennes -> Halsted
+West,10,0.014737972824344109,Halsted -> Racine
+West,11,0.014173058891041418,Racine -> Ashland*
+West,12,0.007832407467201525,Ashland* -> Damen
+West,13,-0.018086695254358912,Damen -> Western*
+West,14,0.002840113369294948,Western* -> California
+West,15,0.0045297007369207165,California -> Kedzie*
+West,16,0.0050210720522537635,Kedzie* -> St. Louis
+West,17,0.006729988914885079,St. Louis -> Pulaski*
+West,18,0.007874502222506656,Pulaski* -> Kostner
+West,19,0.003257582982830338,Kostner -> Cicero*
+East,0,-0.06580648249667012,Ford City -> Cicero
+East,1,0.01697158465076159,Cicero -> Kostner
+East,2,0.01367053070370409,Kostner -> Pulaski
+East,3,0.02217593482241316,Pulaski -> St. Louis
+East,4,0.0186751650686097,St. Louis -> Kedzie
+East,5,0.01287362180957898,Kedzie -> California
+East,6,-0.006623351125609664,California -> Western Term.
+East,7,-0.008300489921774942,Western Term. -> Damen
+East,8,0.019307111820428966,Damen -> Ashland
+East,9,0.024301389123901875,Ashland -> Racine
+East,10,0.016436619400046263,Racine -> Halsted*
+East,11,0.006661591243613219,Halsted* -> Vincennes
+East,12,-0.014006212665793995,Vincennes -> Red Line*
+East,13,0.0002142571166407786,Red Line* -> King Dr
+East,14,0.010254463234430914,King Dr -> Cottage Grove*
+East,15,0.009758529865487729,Cottage Grove* -> Greenwood
+East,16,0.004973844861260128,Greenwood -> Stony Island*
+East,17,0.00675147890223476,Stony Island* -> Jeffery*
+East,18,0.012982786623522856,Jeffery* -> Yates
+East,19,0.012568809460504553,Yates -> Exchange

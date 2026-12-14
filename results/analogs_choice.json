@@ -1,0 +1,8 @@
+{
+  "weights": "state x2",
+  "K": 100,
+  "m": 50.0,
+  "tuned_on": "2026-10-01..2026-10-23",
+  "library": "training split only",
+  "ign_tune": 0.6161390833068483
+}

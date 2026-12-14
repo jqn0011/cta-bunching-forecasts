@@ -1,0 +1,9 @@
+period,subset,swap,cases,real,sim
+live,all 10-min cases,case bus reaches the target before the bus ahead of it,11043,0.11147333152223128,0.10494521416281806
+live,all 10-min cases,the bus behind reaches the target before the case bus,15306,0.11230889847118777,0.11618123611655559
+live,analogs > 0.3,case bus reaches the target before the bus ahead of it,1110,0.2774774774774775,0.30144144144144147
+live,analogs > 0.3,the bus behind reaches the target before the case bus,1170,0.1717948717948718,0.16381623931623934
+test,all 10-min cases,case bus reaches the target before the bus ahead of it,2275,0.12571428571428572,0.11471868131868132
+test,all 10-min cases,the bus behind reaches the target before the case bus,3099,0.12842852533075186,0.1309051306873185
+test,analogs > 0.3,case bus reaches the target before the bus ahead of it,271,0.2952029520295203,0.31343173431734317
+test,analogs > 0.3,the bus behind reaches the target before the case bus,292,0.1780821917808219,0.17160958904109588

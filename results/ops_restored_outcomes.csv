@@ -1,0 +1,6 @@
+lead,kept_cases,kept_headway_changed,kept_flipped_to_bunched,kept_flipped_to_not,bunched_share_frozen,bunched_share_kept_restored,missing_cases_recovered,bunched_share_recovered,bunched_share_all_restored
+all,112861,7318,971,0,0.1547,0.1633,8449,0.1514,0.1625
+5,18581,1245,155,0,0.1467,0.1550,1419,0.1311,0.1533
+10,17735,1198,171,0,0.1522,0.1619,1365,0.1524,0.1612
+20,32949,2179,286,0,0.1571,0.1658,2492,0.1569,0.1651
+40,43596,2696,359,0,0.1573,0.1655,3173,0.1557,0.1649

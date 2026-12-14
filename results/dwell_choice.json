@@ -1,0 +1,27 @@
+{
+  "lam": 2.0,
+  "sig": 0.8,
+  "noise": "idio",
+  "sd": 1.0,
+  "m": 100.0,
+  "members": 200,
+  "tuned_on": "2026-10-01..2026-10-23 (archive inputs and truth)",
+  "run_time_model": "archive training split (2024, 2025, Sep 2026)",
+  "ign_tune": 0.5927602757557339,
+  "twin": {
+    "lam": 0.0,
+    "note": "same settings with the feedback switched"
+  },
+  "simulated_share_tune": 1.0,
+  "declared": {
+    "at": "2026-12-08 19:51 CST",
+    "code_sha256_16": "79292002a492633b",
+    "status": "declared post-freeze run (E2 challenger: dwell-feedback simulator ensemble); the frozen analogs stay the model of record (F4)",
+    "primary": "dwell vs analog: paired ignorance gain per lead (5, 10, 20, 40 min) on the same cases, frozen.evaluate (1000 whole-day bootstrap draws, Bonferroni over 4 leads = 98.75%)",
+    "rule": "per lead and period: 'beats' if the paired Bonferroni ignorance interval is above zero, 'worse' if below, \"can't tell\" if it straddles zero; Brier skill reported beside it",
+    "secondary": "feedback on vs off: the chosen run against its twin with the feedback switched (same random numbers), same rule",
+    "descriptive": "dwell vs boosting (F13) and vs the calibrated analogs (F11), same cases, no verdict; after scoring, dwell_explain.py splits the scored cases by situations known at issue time (leader already past the target or not, already bunched or not, distance from the start), also no verdict",
+    "periods": "test week Oct 24-30 (archive inputs and truth); live Nov 3-Dec 7 (replayed from thinned 5-min logger snapshots, 30-s truth); each scored once",
+    "fallback": "cases whose bus is missing from the issue-time state get the trailing climatology"
+  }
+}
