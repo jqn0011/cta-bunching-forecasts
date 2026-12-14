@@ -230,7 +230,7 @@ def after_lock():
     persist = pd.read_csv(RES / "live_scores.csv").query("ref == 'trailing' and model == 'persist'")
     boost_vs = pd.read_csv(RES / "boost_scores.csv").query("period == 'live weeks' and model == 'boost vs analog'")
     fig, (a, b) = plt.subplots(1, 2, figsize=(W, 2.75))
-    labels = ["Analogs (locked Nov 2)", "Gradient boosting", "Bus-by-bus simulator", "Persistence"]
+    labels = ["Analogs (frozen Nov 2)", "Gradient boosting", "Bus-by-bus simulator", "Persistence"]
     series(a, persist, "brier_skill", "bss_lo", "bss_hi", GRAY, labels[3], 1.0, "--", "s")
     series(a, live[live.model == "boost"], "brier_skill", "bss_lo", "bss_hi", PURPLE, labels[1], 1.0, "-", "^")
     series(a, live[live.model == "dwell"], "brier_skill", "bss_lo", "bss_hi", TEAL, labels[2], 1.05, "-", "X")

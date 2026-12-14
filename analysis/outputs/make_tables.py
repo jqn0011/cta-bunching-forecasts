@@ -68,8 +68,8 @@ lines += [r"\bottomrule", r"\end{tabular}"]
 df = pd.read_csv(RES / "cta_compare_later.csv")
 df = df[df.ref == "trailing"]
 leads = sorted(df.lead.unique())
-names = [("cta", r"CTA's predictions, made into probabilities"), ("analog", r"Analogs (locked)"),
-         ("boost", r"Gradient boosting (after the lock)"), ("dwell", r"Bus-by-bus simulator (after the lock)")]
+names = [("cta", r"CTA's predictions, made into probabilities"), ("analog", r"Analogs (frozen)"),
+         ("boost", r"Gradient boosting (after the freeze)"), ("dwell", r"Bus-by-bus simulator (after the freeze)")]
 lines = header_note("results/cta_compare_later.csv (ref = trailing)")
 lines += [r"\begin{tabular}{l" + "c" * len(leads) + "}", r"\toprule",
           r"& \multicolumn{" + str(len(leads)) + r"}{c}{Brier skill, \% [98.75\% interval], by lead time} \\",
